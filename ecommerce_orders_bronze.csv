@@ -1,0 +1,1001 @@
+order_id,order_date,customer_name,customer_email,product_name,category,quantity,unit_price,discount,payment_method,status,state,seller_name
+1,2024-03-22 03:01,Lucas Alves,name@company.org,macbook air,Eletronicos,3,4500,100.0,PIX,cancelled,SP,TechStore
+2,12-01-2024,Beatriz Costa,name@company.org,galaxy s23,Eletronicos,1,4500,,Credit Card,cancelled,RJ,MegaShop
+3,2024-01-20 06:48,Ana Souza,,Notebook Dell,informatica,3,3500,0.0,boleto,Completed,mg,megashop
+4,09/03/2024,Lucas Alves,email@example.com,iphone13,Eletronicos,-1,3500,200.0,Credit Card,Cancelled,SP,techstore
+5,2024/01/13,JOÃO SILVA,email@example.com,galaxy s23,Eletronicos,-1,5000,100.0,PIX,completed,MG,techstore
+6,21/01/2024,Fernanda Rocha,user@domain.com,iPhone 13,Eletronics,3,4500,200.0,pix,Cancelled,SP,techstore
+7,13/03/2024,Ana Souza,,iphone 13,eletrônicos,2,7000,,PIX,Cancelled,mg,megashop
+8,2024-03-15 12:23,Fernanda Rocha,user@domain.com,iphone13,eletrônicos,2,4500,,Credit Card,cancelled,MG,TechStore
+9,2024/02/19,Fernanda Rocha,user@domain.com,Notebook Dell,Eletronicos,-1,5000,0.0,boleto,cancelled,sp,megashop
+10,01/01/2024,JOÃO SILVA,email@example.com,Notebook Dell,eletrônicos,3,4500,0.0,PIX,Completed,MG,MegaShop
+11,03/03/2024,Beatriz Costa,user@domain.com,iphone13,Eletronicos,3,5000,100.0,pix,Completed,MG,techstore
+12,17/01/2024,Lucas Alves,name@company.org,galaxy s23,Informatica,2,5000,,boleto,cancelled,MG,megashop
+13,16/01/2024,Maria Silva,name@company.org,iphone13,Eletronicos,1,5000,0.0,Credit Card,Completed,SP,MegaShop
+14,10-01-2024,JOÃO SILVA,name@company.org,MacBook Air,Informatica,3,7000,100.0,Credit Card,Completed,SP,megashop
+15,15-02-2024,Lucas Alves,user@domain.com,Notebook Dell,Eletronicos,-1,3500,0.0,Credit Card,completed,sp,megashop
+16,18-01-2024,Fernanda Rocha,user@domain.com,macbook air,Eletronicos,3,7000,100.0,credit_card,Completed,SP,techstore
+17,22/01/2024,Carlos Lima,user@domain.com,iPhone 13,Informatica,-1,4500,,boleto,cancelled,RJ,megashop
+18,30/03/2024,Maria Silva,email@example.com,macbook air,Eletronicos,-1,4500,100.0,boleto,Completed,SP,megashop
+19,2024-03-05 16:10,Lucas Alves,user@domain.com,Galaxy S23,Informatica,1,3500,100.0,credit_card,completed,MG,TechStore
+20,20/03/2024,Ana Souza,email@example.com,notebook dell,eletrônicos,3,5000,100.0,boleto,cancelled,RJ,TechStore
+21,02/01/2024,Ana Souza,email@example.com,iphone13,eletrônicos,1,3500,100.0,boleto,Cancelled,sp,megashop
+22,2024/03/10,Maria Silva,name@company.org,iphone13,informatica,1,5000,0.0,Credit Card,Cancelled,RJ,techstore
+23,2024-02-13 06:43,Lucas Alves,user@domain.com,notebook dell,Eletronics,3,7000,200.0,credit_card,Completed,RJ,techstore
+24,2024-03-22 08:10,Lucas Alves,user@domain.com,iphone 13,informatica,-1,7000,0.0,credit_card,Cancelled,MG,techstore
+25,25/02/2024,Lucas Alves,email@example.com,Galaxy S23,Eletronicos,3,5000,0.0,boleto,cancelled,MG,techstore
+26,2024/01/31,Fernanda Rocha,name@company.org,notebook dell,eletrônicos,2,7000,0.0,boleto,completed,mg,TechStore
+27,2024/02/18,Ana Souza,,Galaxy S23,eletrônicos,-1,4500,100.0,credit_card,completed,rj,MegaShop
+28,2024-02-05 02:49,Maria Silva,email@example.com,galaxy s23,eletrônicos,3,5000,,PIX,Cancelled,SP,TechStore
+29,17/03/2024,Ana Souza,,iPhone 13,Informatica,3,7000,0.0,credit_card,completed,RJ,megashop
+30,2024/01/09,Lucas Alves,email@example.com,notebook dell,Eletronics,3,5000,0.0,pix,Cancelled,MG,techstore
+31,2024-01-25 13:42,Ana Souza,,galaxy s23,eletrônicos,-1,4500,200.0,pix,Cancelled,rj,megashop
+32,2024/02/26,Maria Silva,email@example.com,Galaxy S23,Eletronics,-1,4500,0.0,Credit Card,completed,sp,TechStore
+33,06-01-2024,Carlos Lima,name@company.org,notebook dell,eletrônicos,1,7000,,Credit Card,Completed,SP,megashop
+34,29-01-2024,JOÃO SILVA,user@domain.com,MacBook Air,informatica,-1,3500,100.0,PIX,Cancelled,rj,megashop
+35,11/03/2024,Fernanda Rocha,email@example.com,galaxy s23,informatica,2,7000,,pix,completed,RJ,megashop
+36,2024-01-10 22:18,JOÃO SILVA,email@example.com,iphone 13,eletrônicos,2,5000,200.0,pix,completed,mg,techstore
+37,09/01/2024,Fernanda Rocha,user@domain.com,notebook dell,Informatica,3,7000,,PIX,Completed,MG,megashop
+38,02-03-2024,JOÃO SILVA,name@company.org,galaxy s23,Informatica,3,7000,,pix,Completed,rj,MegaShop
+39,2024-03-26 21:51,Carlos Lima,name@company.org,iPhone 13,Eletronicos,-1,4500,,pix,completed,rj,techstore
+40,2024/01/07,Fernanda Rocha,email@example.com,notebook dell,Eletronics,3,4500,,pix,Cancelled,SP,megashop
+41,2024-01-03 23:34,Fernanda Rocha,user@domain.com,iPhone 13,eletrônicos,1,5000,100.0,Credit Card,Completed,MG,techstore
+42,2024/01/31,JOÃO SILVA,email@example.com,iphone13,eletrônicos,1,4500,,boleto,Completed,MG,TechStore
+43,09/02/2024,Maria Silva,user@domain.com,galaxy s23,informatica,-1,7000,100.0,credit_card,Completed,RJ,megashop
+44,2024-03-25 11:04,Carlos Lima,,Notebook Dell,Informatica,3,3500,,Credit Card,cancelled,sp,MegaShop
+45,2024/03/19,Fernanda Rocha,email@example.com,Galaxy S23,Eletronicos,-1,7000,,boleto,cancelled,sp,megashop
+46,2024/03/13,JOÃO SILVA,,MacBook Air,eletrônicos,-1,5000,0.0,boleto,Cancelled,RJ,MegaShop
+47,17/03/2024,Lucas Alves,user@domain.com,notebook dell,Informatica,3,3500,100.0,PIX,completed,mg,megashop
+48,23/03/2024,Carlos Lima,email@example.com,Galaxy S23,Eletronics,-1,3500,0.0,PIX,Cancelled,rj,MegaShop
+49,2024/02/24,Ana Souza,email@example.com,Galaxy S23,Eletronicos,3,5000,,Credit Card,Cancelled,SP,techstore
+50,25/01/2024,Ana Souza,user@domain.com,Galaxy S23,Eletronics,-1,5000,200.0,Credit Card,Cancelled,SP,techstore
+51,2024-02-05 01:03,Beatriz Costa,user@domain.com,galaxy s23,Informatica,3,4500,,pix,cancelled,RJ,techstore
+52,07-01-2024,Maria Silva,,iPhone 13,eletrônicos,-1,3500,0.0,Credit Card,Cancelled,SP,techstore
+53,16-01-2024,Ana Souza,,notebook dell,Eletronics,-1,4500,,PIX,Completed,MG,TechStore
+54,27/01/2024,Beatriz Costa,name@company.org,iphone13,eletrônicos,3,3500,100.0,credit_card,cancelled,rj,megashop
+55,07/02/2024,Ana Souza,user@domain.com,Galaxy S23,Informatica,3,5000,,credit_card,completed,mg,techstore
+56,04-02-2024,Maria Silva,email@example.com,MacBook Air,Eletronics,1,4500,200.0,pix,Cancelled,MG,megashop
+57,2024-02-26 02:38,Maria Silva,email@example.com,Galaxy S23,informatica,1,7000,200.0,PIX,Completed,mg,MegaShop
+58,14/03/2024,Beatriz Costa,email@example.com,notebook dell,Informatica,2,7000,,credit_card,cancelled,RJ,megashop
+59,12-02-2024,Ana Souza,,notebook dell,informatica,1,4500,200.0,credit_card,cancelled,SP,MegaShop
+60,2024-02-02 10:07,JOÃO SILVA,,macbook air,Eletronics,-1,3500,,PIX,cancelled,mg,megashop
+61,2024-01-07 06:17,Maria Silva,,Galaxy S23,eletrônicos,2,5000,,boleto,Completed,MG,megashop
+62,12-01-2024,Lucas Alves,name@company.org,galaxy s23,informatica,1,7000,0.0,boleto,cancelled,rj,megashop
+63,2024-02-01 14:35,Ana Souza,name@company.org,notebook dell,Eletronics,2,7000,100.0,PIX,Cancelled,SP,MegaShop
+64,2024/02/08,Ana Souza,,macbook air,informatica,-1,4500,,pix,cancelled,RJ,techstore
+65,2024/03/30,Lucas Alves,user@domain.com,MacBook Air,Informatica,-1,4500,,pix,completed,rj,TechStore
+66,17-01-2024,Maria Silva,user@domain.com,iphone 13,Informatica,3,3500,,Credit Card,Completed,rj,MegaShop
+67,2024/02/13,Lucas Alves,,MacBook Air,informatica,-1,3500,200.0,credit_card,Completed,sp,MegaShop
+68,30/01/2024,Lucas Alves,,galaxy s23,Eletronicos,-1,3500,0.0,credit_card,Cancelled,SP,MegaShop
+69,15/02/2024,JOÃO SILVA,name@company.org,iphone13,informatica,2,4500,,pix,completed,rj,techstore
+70,30-01-2024,Ana Souza,user@domain.com,macbook air,eletrônicos,3,7000,200.0,credit_card,cancelled,RJ,MegaShop
+71,22-03-2024,Fernanda Rocha,name@company.org,MacBook Air,Eletronicos,3,7000,200.0,Credit Card,cancelled,MG,MegaShop
+72,2024-03-14 09:44,Beatriz Costa,email@example.com,iPhone 13,informatica,3,3500,,pix,Cancelled,sp,MegaShop
+73,2024/01/29,Fernanda Rocha,user@domain.com,MacBook Air,Eletronicos,3,4500,0.0,PIX,Cancelled,mg,techstore
+74,2024/01/12,Beatriz Costa,name@company.org,macbook air,Eletronics,-1,4500,100.0,Credit Card,Cancelled,rj,MegaShop
+75,2024/02/13,Maria Silva,,notebook dell,Eletronicos,1,4500,100.0,boleto,Completed,rj,MegaShop
+76,27/03/2024,Carlos Lima,user@domain.com,iPhone 13,informatica,3,7000,200.0,PIX,Cancelled,MG,techstore
+77,23/03/2024,Maria Silva,user@domain.com,iPhone 13,Eletronics,-1,5000,,pix,Completed,SP,techstore
+78,09-03-2024,Lucas Alves,name@company.org,iphone13,Informatica,-1,5000,,PIX,cancelled,RJ,TechStore
+79,2024-03-29 11:13,Lucas Alves,email@example.com,Notebook Dell,informatica,-1,7000,100.0,boleto,Completed,rj,MegaShop
+80,2024-01-25 03:54,Fernanda Rocha,user@domain.com,Notebook Dell,eletrônicos,-1,3500,100.0,Credit Card,completed,SP,techstore
+81,2024/03/16,Fernanda Rocha,user@domain.com,iphone 13,eletrônicos,2,5000,100.0,PIX,Cancelled,sp,TechStore
+82,2024-03-25 00:08,JOÃO SILVA,email@example.com,galaxy s23,Eletronicos,1,5000,100.0,Credit Card,cancelled,MG,TechStore
+83,2024-01-09 15:28,Lucas Alves,name@company.org,macbook air,Eletronics,3,3500,,pix,Completed,SP,megashop
+84,2024-02-21 13:43,Ana Souza,user@domain.com,iphone 13,Eletronicos,1,7000,,Credit Card,Cancelled,MG,MegaShop
+85,2024-02-18 19:33,Fernanda Rocha,user@domain.com,macbook air,eletrônicos,3,7000,,pix,cancelled,sp,megashop
+86,2024/02/13,Lucas Alves,,galaxy s23,Eletronics,-1,3500,200.0,Credit Card,cancelled,SP,TechStore
+87,2024/01/11,Lucas Alves,user@domain.com,iphone13,Informatica,1,5000,100.0,boleto,cancelled,mg,TechStore
+88,06-02-2024,JOÃO SILVA,name@company.org,iphone13,Eletronics,3,3500,100.0,PIX,Cancelled,SP,MegaShop
+89,14/03/2024,Ana Souza,user@domain.com,galaxy s23,Eletronics,-1,3500,200.0,boleto,Completed,sp,techstore
+90,13/03/2024,Carlos Lima,user@domain.com,notebook dell,Informatica,1,4500,0.0,boleto,completed,RJ,MegaShop
+91,2024-02-11 18:38,Lucas Alves,name@company.org,iphone13,Eletronics,1,3500,100.0,pix,cancelled,rj,megashop
+92,2024/02/23,Lucas Alves,user@domain.com,MacBook Air,informatica,1,5000,,boleto,Completed,sp,megashop
+93,2024/03/17,Ana Souza,name@company.org,Notebook Dell,Eletronicos,2,5000,100.0,credit_card,cancelled,mg,megashop
+94,2024-01-23 04:24,Carlos Lima,,iPhone 13,Informatica,2,5000,0.0,credit_card,Cancelled,MG,megashop
+95,2024-03-14 12:45,Ana Souza,,iphone 13,informatica,-1,5000,0.0,pix,Cancelled,SP,megashop
+96,2024/01/14,JOÃO SILVA,email@example.com,Notebook Dell,eletrônicos,-1,3500,,credit_card,Completed,MG,techstore
+97,2024/02/14,JOÃO SILVA,name@company.org,iphone 13,informatica,2,4500,0.0,Credit Card,Completed,sp,megashop
+98,29-02-2024,Maria Silva,name@company.org,MacBook Air,Informatica,-1,5000,200.0,boleto,Cancelled,MG,TechStore
+99,2024-02-15 16:04,Ana Souza,user@domain.com,galaxy s23,Eletronicos,3,7000,,credit_card,cancelled,rj,TechStore
+100,2024-02-27 18:41,Carlos Lima,name@company.org,iphone13,Eletronics,2,5000,,credit_card,completed,SP,techstore
+101,31-03-2024,Carlos Lima,email@example.com,Notebook Dell,informatica,2,5000,200.0,credit_card,Cancelled,SP,MegaShop
+102,2024/01/13,Maria Silva,name@company.org,iphone 13,Eletronics,-1,5000,200.0,boleto,cancelled,sp,TechStore
+103,2024/02/09,Maria Silva,,Notebook Dell,Eletronics,3,4500,0.0,Credit Card,completed,RJ,megashop
+104,2024-01-25 07:08,Lucas Alves,user@domain.com,Notebook Dell,informatica,2,3500,200.0,Credit Card,cancelled,sp,techstore
+105,2024/01/24,Lucas Alves,,Galaxy S23,Informatica,2,7000,0.0,PIX,Cancelled,mg,megashop
+106,30-01-2024,Carlos Lima,email@example.com,galaxy s23,Informatica,3,7000,100.0,PIX,cancelled,sp,techstore
+107,2024-03-18 04:55,Lucas Alves,email@example.com,macbook air,Eletronicos,3,3500,,boleto,Completed,sp,MegaShop
+108,2024/02/27,Maria Silva,,notebook dell,Eletronicos,-1,3500,100.0,pix,Cancelled,sp,megashop
+109,11/01/2024,JOÃO SILVA,email@example.com,iPhone 13,Eletronics,1,5000,0.0,pix,completed,mg,megashop
+110,27/02/2024,Beatriz Costa,name@company.org,macbook air,Informatica,1,3500,200.0,credit_card,Cancelled,sp,MegaShop
+111,16-01-2024,Beatriz Costa,user@domain.com,macbook air,Eletronicos,-1,7000,0.0,PIX,completed,mg,techstore
+112,2024-02-07 13:00,Beatriz Costa,name@company.org,Notebook Dell,Eletronicos,3,4500,,PIX,Completed,rj,megashop
+113,2024-01-06 20:24,Ana Souza,email@example.com,Galaxy S23,Eletronicos,3,5000,0.0,PIX,Cancelled,sp,TechStore
+114,15/02/2024,Maria Silva,name@company.org,MacBook Air,Eletronicos,2,7000,,boleto,completed,SP,techstore
+115,2024-01-06 10:59,Fernanda Rocha,email@example.com,Galaxy S23,Eletronics,3,7000,,boleto,Completed,mg,MegaShop
+116,04-02-2024,Ana Souza,,iphone 13,Informatica,3,7000,,pix,Cancelled,MG,MegaShop
+117,2024/01/11,Maria Silva,email@example.com,iphone13,Eletronics,1,7000,100.0,boleto,Cancelled,rj,megashop
+118,22-01-2024,Ana Souza,email@example.com,iPhone 13,Eletronicos,3,7000,0.0,pix,Cancelled,MG,techstore
+119,04/01/2024,Fernanda Rocha,user@domain.com,Notebook Dell,Eletronics,-1,3500,100.0,pix,Completed,MG,techstore
+120,2024/03/27,Carlos Lima,name@company.org,Notebook Dell,Eletronics,3,7000,0.0,Credit Card,Completed,SP,techstore
+121,04/03/2024,Beatriz Costa,,galaxy s23,Informatica,1,5000,200.0,Credit Card,Completed,sp,TechStore
+122,2024-02-27 05:57,Beatriz Costa,email@example.com,macbook air,Eletronics,-1,3500,200.0,boleto,completed,mg,techstore
+123,16-02-2024,Maria Silva,name@company.org,Notebook Dell,informatica,1,4500,100.0,PIX,Cancelled,rj,techstore
+124,19-03-2024,Fernanda Rocha,,iphone13,eletrônicos,3,7000,,boleto,Completed,rj,megashop
+125,2024-03-28 16:22,Fernanda Rocha,,iphone13,informatica,2,4500,100.0,Credit Card,Cancelled,sp,techstore
+126,11/02/2024,Lucas Alves,email@example.com,macbook air,Eletronics,3,5000,0.0,Credit Card,Cancelled,MG,TechStore
+127,2024-03-05 20:10,Maria Silva,user@domain.com,iPhone 13,informatica,2,4500,200.0,boleto,completed,MG,megashop
+128,20/03/2024,Fernanda Rocha,,notebook dell,Eletronics,-1,5000,200.0,pix,Completed,mg,TechStore
+129,21/01/2024,Ana Souza,email@example.com,Notebook Dell,Eletronics,-1,7000,100.0,pix,completed,RJ,TechStore
+130,10/02/2024,Maria Silva,name@company.org,iPhone 13,Eletronics,1,5000,,pix,cancelled,sp,techstore
+131,11-02-2024,Carlos Lima,,galaxy s23,Informatica,3,4500,100.0,credit_card,Completed,rj,megashop
+132,31-01-2024,Beatriz Costa,email@example.com,MacBook Air,Eletronics,3,3500,0.0,PIX,Completed,SP,megashop
+133,18-01-2024,Maria Silva,user@domain.com,macbook air,eletrônicos,3,7000,200.0,boleto,Cancelled,SP,megashop
+134,05-03-2024,Ana Souza,user@domain.com,Notebook Dell,informatica,3,3500,100.0,boleto,completed,sp,megashop
+135,05-03-2024,JOÃO SILVA,,macbook air,eletrônicos,1,4500,200.0,boleto,Cancelled,sp,megashop
+136,19-03-2024,Fernanda Rocha,email@example.com,iPhone 13,Eletronics,3,5000,,boleto,Completed,rj,MegaShop
+137,29-03-2024,JOÃO SILVA,user@domain.com,macbook air,informatica,-1,5000,100.0,pix,completed,mg,techstore
+138,2024/01/05,Carlos Lima,,iphone 13,Informatica,1,4500,0.0,Credit Card,cancelled,MG,megashop
+139,2024/01/08,JOÃO SILVA,,MacBook Air,informatica,2,5000,,boleto,Cancelled,mg,MegaShop
+140,2024/03/19,Fernanda Rocha,name@company.org,galaxy s23,eletrônicos,2,5000,200.0,pix,Cancelled,rj,MegaShop
+141,2024/03/12,Fernanda Rocha,,iphone 13,Eletronics,3,3500,,credit_card,Cancelled,mg,TechStore
+142,2024/02/14,Beatriz Costa,name@company.org,galaxy s23,eletrônicos,3,7000,100.0,credit_card,completed,sp,TechStore
+143,2024/03/26,Lucas Alves,,MacBook Air,Eletronicos,2,3500,0.0,Credit Card,Completed,MG,techstore
+144,2024/02/22,Ana Souza,email@example.com,iPhone 13,Eletronicos,-1,7000,100.0,PIX,completed,MG,TechStore
+145,23/01/2024,Lucas Alves,,galaxy s23,Eletronicos,2,3500,,credit_card,Cancelled,MG,TechStore
+146,12/02/2024,Fernanda Rocha,email@example.com,iphone13,Eletronics,-1,4500,,Credit Card,cancelled,mg,MegaShop
+147,24-01-2024,Fernanda Rocha,name@company.org,notebook dell,informatica,3,5000,100.0,boleto,Completed,rj,TechStore
+148,24-01-2024,JOÃO SILVA,email@example.com,MacBook Air,Eletronics,3,4500,0.0,boleto,Cancelled,MG,TechStore
+149,2024/02/03,JOÃO SILVA,,notebook dell,informatica,2,3500,0.0,boleto,Completed,mg,MegaShop
+150,17-02-2024,Lucas Alves,name@company.org,Notebook Dell,Informatica,2,4500,,PIX,cancelled,MG,techstore
+151,2024-02-01 21:48,Maria Silva,user@domain.com,macbook air,informatica,1,7000,200.0,Credit Card,completed,sp,MegaShop
+152,2024-03-07 14:07,Carlos Lima,,iphone 13,informatica,2,7000,0.0,pix,cancelled,MG,TechStore
+153,2024-03-12 14:43,Lucas Alves,email@example.com,Galaxy S23,informatica,3,3500,,credit_card,Completed,rj,MegaShop
+154,2024/03/30,Carlos Lima,user@domain.com,iphone 13,eletrônicos,1,3500,,pix,Cancelled,rj,megashop
+155,18-02-2024,Beatriz Costa,name@company.org,iphone 13,eletrônicos,2,5000,0.0,credit_card,Completed,RJ,megashop
+156,27-03-2024,Ana Souza,name@company.org,iphone 13,Eletronics,-1,7000,100.0,Credit Card,Completed,SP,megashop
+157,19-03-2024,Beatriz Costa,user@domain.com,iPhone 13,eletrônicos,2,3500,0.0,credit_card,cancelled,rj,techstore
+158,2024/03/10,Beatriz Costa,name@company.org,Notebook Dell,eletrônicos,1,4500,200.0,boleto,completed,mg,techstore
+159,2024-02-22 09:17,Ana Souza,,notebook dell,informatica,1,4500,,boleto,cancelled,rj,techstore
+160,08/02/2024,Fernanda Rocha,email@example.com,MacBook Air,Eletronicos,-1,4500,100.0,PIX,cancelled,rj,techstore
+161,2024/02/19,Maria Silva,,macbook air,eletrônicos,2,5000,0.0,credit_card,Cancelled,rj,TechStore
+162,2024/01/10,Maria Silva,email@example.com,Galaxy S23,eletrônicos,2,7000,100.0,credit_card,cancelled,sp,techstore
+163,2024/02/20,Ana Souza,,galaxy s23,Eletronics,3,5000,,PIX,cancelled,rj,TechStore
+164,2024-03-01 10:58,Beatriz Costa,,Galaxy S23,eletrônicos,2,5000,200.0,credit_card,Cancelled,MG,megashop
+165,07-02-2024,Beatriz Costa,name@company.org,Notebook Dell,Eletronics,3,4500,,pix,cancelled,rj,techstore
+166,2024-02-15 05:08,Fernanda Rocha,user@domain.com,iPhone 13,Eletronicos,-1,4500,0.0,pix,completed,mg,techstore
+167,2024-01-09 22:09,Beatriz Costa,email@example.com,MacBook Air,Informatica,1,4500,,credit_card,Completed,MG,megashop
+168,02/01/2024,Maria Silva,,iphone13,informatica,3,5000,0.0,Credit Card,completed,sp,MegaShop
+169,15-02-2024,Beatriz Costa,,Galaxy S23,eletrônicos,-1,3500,200.0,boleto,Completed,mg,TechStore
+170,12/01/2024,Maria Silva,user@domain.com,MacBook Air,Informatica,-1,7000,0.0,boleto,Completed,MG,TechStore
+171,2024/01/30,Beatriz Costa,user@domain.com,iPhone 13,eletrônicos,-1,5000,0.0,boleto,Completed,sp,techstore
+172,20-02-2024,Fernanda Rocha,email@example.com,iphone 13,Eletronicos,2,4500,,PIX,Cancelled,SP,TechStore
+173,2024-02-25 07:53,Lucas Alves,email@example.com,galaxy s23,Informatica,1,5000,,pix,completed,RJ,megashop
+174,2024-02-25 05:43,Maria Silva,name@company.org,galaxy s23,eletrônicos,-1,3500,200.0,pix,completed,mg,megashop
+175,2024/02/10,Fernanda Rocha,,galaxy s23,Eletronicos,1,3500,200.0,Credit Card,Completed,sp,megashop
+176,2024/02/27,Beatriz Costa,user@domain.com,iphone13,informatica,-1,3500,0.0,PIX,Cancelled,rj,TechStore
+177,07/02/2024,JOÃO SILVA,,galaxy s23,Eletronics,1,4500,100.0,boleto,cancelled,sp,TechStore
+178,2024/01/22,Ana Souza,user@domain.com,Galaxy S23,Informatica,-1,5000,,PIX,completed,rj,TechStore
+179,18-01-2024,Ana Souza,email@example.com,notebook dell,informatica,-1,5000,,Credit Card,Cancelled,RJ,techstore
+180,02/03/2024,Ana Souza,,notebook dell,Eletronics,-1,5000,200.0,pix,Cancelled,SP,techstore
+181,2024/03/16,Fernanda Rocha,,iphone13,Informatica,1,7000,100.0,pix,completed,mg,MegaShop
+182,31-01-2024,Beatriz Costa,user@domain.com,MacBook Air,informatica,2,7000,,pix,cancelled,MG,TechStore
+183,16/02/2024,Lucas Alves,email@example.com,iPhone 13,informatica,1,3500,100.0,pix,Cancelled,rj,TechStore
+184,02-01-2024,Carlos Lima,email@example.com,macbook air,eletrônicos,2,4500,,boleto,Completed,rj,TechStore
+185,2024/02/07,Ana Souza,email@example.com,MacBook Air,eletrônicos,1,3500,100.0,PIX,cancelled,RJ,megashop
+186,2024-01-13 14:46,Fernanda Rocha,email@example.com,iphone13,Eletronicos,-1,5000,0.0,boleto,Completed,mg,techstore
+187,01/02/2024,Fernanda Rocha,,notebook dell,eletrônicos,2,5000,,Credit Card,cancelled,rj,TechStore
+188,19/03/2024,Ana Souza,name@company.org,iphone13,informatica,-1,7000,0.0,credit_card,completed,RJ,MegaShop
+189,26-01-2024,Beatriz Costa,,iphone13,Eletronics,3,7000,200.0,boleto,cancelled,MG,techstore
+190,2024-03-27 22:51,JOÃO SILVA,email@example.com,galaxy s23,Eletronicos,3,3500,100.0,Credit Card,Cancelled,mg,techstore
+191,06-03-2024,Lucas Alves,name@company.org,macbook air,eletrônicos,2,7000,,PIX,completed,rj,MegaShop
+192,18-01-2024,JOÃO SILVA,user@domain.com,Galaxy S23,Informatica,-1,3500,200.0,PIX,cancelled,rj,megashop
+193,2024-02-23 22:53,Fernanda Rocha,user@domain.com,Galaxy S23,Eletronics,-1,7000,100.0,credit_card,Cancelled,sp,MegaShop
+194,2024/01/22,Beatriz Costa,email@example.com,iPhone 13,Informatica,-1,3500,0.0,PIX,completed,rj,TechStore
+195,2024-03-24 07:19,Carlos Lima,email@example.com,iphone13,eletrônicos,1,7000,200.0,Credit Card,Cancelled,mg,megashop
+196,2024/01/22,Beatriz Costa,email@example.com,macbook air,eletrônicos,2,4500,0.0,boleto,Cancelled,RJ,MegaShop
+197,2024/03/06,Fernanda Rocha,user@domain.com,iphone 13,eletrônicos,1,4500,,Credit Card,completed,mg,MegaShop
+198,01-02-2024,Carlos Lima,,iphone13,Eletronicos,-1,4500,200.0,pix,Cancelled,mg,MegaShop
+199,2024-02-28 15:20,Fernanda Rocha,email@example.com,macbook air,Informatica,1,3500,,Credit Card,cancelled,sp,megashop
+200,2024/02/04,Lucas Alves,,iPhone 13,Eletronicos,3,5000,100.0,credit_card,cancelled,SP,TechStore
+201,2024/01/21,JOÃO SILVA,name@company.org,galaxy s23,Eletronicos,1,7000,100.0,boleto,Cancelled,SP,MegaShop
+202,26-03-2024,Lucas Alves,name@company.org,iphone13,Eletronicos,1,7000,200.0,credit_card,completed,rj,TechStore
+203,2024-01-17 18:14,Fernanda Rocha,email@example.com,notebook dell,eletrônicos,-1,3500,0.0,pix,Completed,sp,megashop
+204,2024/01/12,JOÃO SILVA,email@example.com,notebook dell,eletrônicos,1,3500,200.0,Credit Card,Completed,MG,TechStore
+205,19-03-2024,Beatriz Costa,name@company.org,MacBook Air,eletrônicos,-1,5000,100.0,credit_card,Completed,sp,TechStore
+206,16/03/2024,Ana Souza,name@company.org,iphone13,eletrônicos,3,7000,200.0,PIX,Cancelled,mg,TechStore
+207,25/03/2024,Carlos Lima,user@domain.com,notebook dell,Eletronicos,2,7000,200.0,Credit Card,cancelled,mg,TechStore
+208,2024/03/08,Beatriz Costa,,iphone 13,Informatica,3,4500,,credit_card,Completed,MG,TechStore
+209,02-01-2024,Carlos Lima,email@example.com,notebook dell,Eletronicos,1,3500,,PIX,completed,RJ,TechStore
+210,2024-02-09 02:32,Ana Souza,,notebook dell,eletrônicos,2,4500,200.0,credit_card,completed,SP,megashop
+211,2024-01-15 14:39,Lucas Alves,user@domain.com,iphone 13,Eletronicos,1,5000,100.0,Credit Card,cancelled,RJ,MegaShop
+212,22-01-2024,Ana Souza,email@example.com,macbook air,Eletronicos,3,3500,0.0,boleto,Completed,rj,megashop
+213,2024/03/06,Fernanda Rocha,name@company.org,iphone13,informatica,-1,4500,200.0,credit_card,completed,mg,TechStore
+214,06/01/2024,JOÃO SILVA,,iPhone 13,informatica,1,7000,200.0,pix,completed,RJ,techstore
+215,2024-02-23 23:20,JOÃO SILVA,user@domain.com,Galaxy S23,informatica,3,3500,200.0,credit_card,cancelled,SP,megashop
+216,06/02/2024,Ana Souza,email@example.com,galaxy s23,informatica,1,7000,0.0,Credit Card,cancelled,RJ,megashop
+217,2024-01-26 23:57,JOÃO SILVA,,macbook air,Eletronics,2,4500,0.0,credit_card,Cancelled,SP,megashop
+218,09/02/2024,Lucas Alves,user@domain.com,galaxy s23,Eletronicos,2,7000,,credit_card,completed,MG,megashop
+219,2024-03-30 11:29,Beatriz Costa,,iPhone 13,Informatica,1,3500,100.0,Credit Card,completed,RJ,MegaShop
+220,10/02/2024,Maria Silva,email@example.com,Galaxy S23,eletrônicos,3,5000,,PIX,Completed,sp,TechStore
+221,22/01/2024,Carlos Lima,email@example.com,galaxy s23,Informatica,3,7000,0.0,boleto,Completed,SP,techstore
+222,2024-03-28 09:52,Lucas Alves,name@company.org,Galaxy S23,Eletronics,1,4500,200.0,pix,Completed,mg,MegaShop
+223,03-02-2024,Maria Silva,user@domain.com,iphone 13,Eletronicos,-1,7000,100.0,credit_card,Completed,sp,techstore
+224,2024-01-26 12:23,JOÃO SILVA,user@domain.com,MacBook Air,eletrônicos,1,5000,0.0,credit_card,Cancelled,SP,TechStore
+225,29-02-2024,Lucas Alves,user@domain.com,notebook dell,eletrônicos,-1,7000,,boleto,completed,sp,MegaShop
+226,05-02-2024,Carlos Lima,email@example.com,macbook air,Informatica,2,3500,100.0,credit_card,Completed,RJ,megashop
+227,18-01-2024,Beatriz Costa,email@example.com,MacBook Air,Eletronics,2,3500,,PIX,Cancelled,rj,MegaShop
+228,24-01-2024,Beatriz Costa,user@domain.com,Notebook Dell,informatica,2,3500,200.0,Credit Card,completed,SP,techstore
+229,25/03/2024,JOÃO SILVA,email@example.com,Galaxy S23,informatica,1,4500,,boleto,Cancelled,MG,TechStore
+230,31/03/2024,Carlos Lima,email@example.com,iPhone 13,Eletronicos,2,4500,,credit_card,completed,MG,techstore
+231,2024/01/03,Lucas Alves,name@company.org,iphone 13,Eletronics,1,5000,100.0,credit_card,Completed,sp,techstore
+232,2024-01-15 16:55,Ana Souza,,galaxy s23,Eletronics,3,3500,200.0,Credit Card,completed,mg,megashop
+233,22/03/2024,Carlos Lima,name@company.org,galaxy s23,Eletronics,3,4500,200.0,Credit Card,completed,mg,TechStore
+234,2024-03-30 18:25,Carlos Lima,name@company.org,iphone 13,Eletronics,1,4500,200.0,credit_card,completed,RJ,MegaShop
+235,2024/01/22,JOÃO SILVA,user@domain.com,Galaxy S23,Eletronicos,1,5000,,boleto,Cancelled,SP,TechStore
+236,07-01-2024,Ana Souza,,macbook air,Informatica,-1,4500,,credit_card,cancelled,MG,techstore
+237,2024/01/21,Maria Silva,email@example.com,iphone13,Eletronics,1,5000,0.0,Credit Card,cancelled,sp,TechStore
+238,11-03-2024,JOÃO SILVA,name@company.org,iPhone 13,Eletronicos,-1,3500,,boleto,completed,sp,megashop
+239,2024-03-30 17:46,Maria Silva,name@company.org,notebook dell,informatica,3,5000,200.0,PIX,cancelled,sp,TechStore
+240,2024-02-16 00:27,Maria Silva,name@company.org,Galaxy S23,eletrônicos,1,5000,,boleto,Completed,rj,TechStore
+241,09/02/2024,Ana Souza,,notebook dell,Eletronics,-1,5000,0.0,Credit Card,cancelled,SP,MegaShop
+242,2024-02-26 14:16,Maria Silva,name@company.org,Notebook Dell,informatica,2,5000,0.0,pix,completed,MG,TechStore
+243,2024-02-19 16:26,Carlos Lima,email@example.com,iPhone 13,informatica,-1,4500,,PIX,completed,SP,megashop
+244,2024-01-23 05:13,Lucas Alves,,notebook dell,eletrônicos,2,4500,0.0,Credit Card,Cancelled,RJ,TechStore
+245,2024-01-12 12:35,Fernanda Rocha,,macbook air,Informatica,-1,5000,200.0,credit_card,cancelled,sp,techstore
+246,2024/03/13,Carlos Lima,email@example.com,galaxy s23,Informatica,1,3500,0.0,pix,cancelled,SP,techstore
+247,05/02/2024,Maria Silva,email@example.com,MacBook Air,Eletronics,-1,3500,,boleto,Completed,RJ,MegaShop
+248,2024/02/09,Lucas Alves,name@company.org,MacBook Air,Eletronics,-1,3500,100.0,boleto,cancelled,MG,TechStore
+249,25/01/2024,Maria Silva,user@domain.com,galaxy s23,informatica,-1,7000,200.0,pix,completed,MG,TechStore
+250,23-01-2024,Maria Silva,user@domain.com,Notebook Dell,eletrônicos,2,3500,100.0,boleto,Cancelled,rj,megashop
+251,22-03-2024,JOÃO SILVA,,MacBook Air,informatica,1,4500,200.0,PIX,Cancelled,RJ,techstore
+252,2024-02-03 23:53,JOÃO SILVA,,Galaxy S23,eletrônicos,1,5000,0.0,Credit Card,completed,RJ,megashop
+253,2024-03-06 00:55,JOÃO SILVA,name@company.org,galaxy s23,informatica,1,7000,100.0,boleto,Cancelled,rj,megashop
+254,2024-02-14 14:16,Maria Silva,,macbook air,Eletronics,2,7000,200.0,PIX,Cancelled,RJ,TechStore
+255,2024/03/02,JOÃO SILVA,email@example.com,iphone 13,informatica,3,5000,200.0,Credit Card,Completed,MG,megashop
+256,2024/03/25,Carlos Lima,email@example.com,notebook dell,Informatica,2,3500,,credit_card,completed,RJ,techstore
+257,28/03/2024,Ana Souza,name@company.org,iphone13,Informatica,-1,5000,200.0,Credit Card,Cancelled,mg,techstore
+258,2024/03/28,Carlos Lima,name@company.org,Notebook Dell,Eletronics,1,4500,200.0,boleto,Cancelled,rj,TechStore
+259,01-03-2024,Beatriz Costa,user@domain.com,galaxy s23,Informatica,1,7000,100.0,credit_card,completed,sp,techstore
+260,2024-02-13 13:36,Carlos Lima,name@company.org,Notebook Dell,eletrônicos,-1,4500,200.0,boleto,Completed,SP,megashop
+261,05/02/2024,Beatriz Costa,user@domain.com,notebook dell,Informatica,2,4500,,pix,cancelled,rj,megashop
+262,01/01/2024,Maria Silva,email@example.com,iPhone 13,eletrônicos,2,5000,0.0,Credit Card,Cancelled,RJ,techstore
+263,2024/01/14,Ana Souza,user@domain.com,MacBook Air,informatica,3,4500,0.0,PIX,Cancelled,rj,techstore
+264,13/02/2024,JOÃO SILVA,user@domain.com,iphone 13,eletrônicos,2,4500,,credit_card,completed,SP,MegaShop
+265,2024-03-24 01:24,Maria Silva,user@domain.com,iphone13,Informatica,3,3500,0.0,pix,cancelled,SP,MegaShop
+266,2024-03-01 22:09,Lucas Alves,,macbook air,Eletronics,2,3500,200.0,PIX,completed,rj,TechStore
+267,06-03-2024,JOÃO SILVA,user@domain.com,Galaxy S23,Eletronics,1,5000,0.0,PIX,completed,RJ,megashop
+268,07/02/2024,Maria Silva,email@example.com,iPhone 13,Eletronicos,-1,4500,,credit_card,cancelled,sp,TechStore
+269,2024/03/06,Ana Souza,,MacBook Air,Eletronicos,1,5000,100.0,credit_card,completed,SP,MegaShop
+270,2024-02-16 21:20,Fernanda Rocha,user@domain.com,iphone 13,eletrônicos,-1,3500,0.0,boleto,Cancelled,rj,MegaShop
+271,12-01-2024,Carlos Lima,,galaxy s23,Informatica,3,4500,0.0,pix,cancelled,mg,techstore
+272,15-01-2024,Fernanda Rocha,,MacBook Air,eletrônicos,1,4500,0.0,PIX,cancelled,RJ,TechStore
+273,28-03-2024,Carlos Lima,user@domain.com,iPhone 13,Eletronicos,2,7000,,boleto,Cancelled,SP,techstore
+274,2024/03/26,Lucas Alves,,notebook dell,eletrônicos,1,7000,100.0,PIX,Completed,SP,techstore
+275,2024/03/05,JOÃO SILVA,,Notebook Dell,Eletronics,-1,4500,0.0,credit_card,completed,MG,megashop
+276,21-02-2024,Carlos Lima,user@domain.com,Notebook Dell,Eletronicos,-1,7000,,pix,Completed,SP,megashop
+277,22-02-2024,Ana Souza,name@company.org,Notebook Dell,Eletronicos,1,3500,200.0,Credit Card,cancelled,RJ,megashop
+278,2024-03-25 11:45,Ana Souza,name@company.org,Notebook Dell,Eletronics,-1,3500,0.0,PIX,Cancelled,mg,TechStore
+279,06/01/2024,JOÃO SILVA,email@example.com,iphone13,Informatica,2,7000,0.0,Credit Card,cancelled,sp,MegaShop
+280,14-01-2024,Maria Silva,name@company.org,macbook air,Eletronicos,1,7000,,PIX,cancelled,MG,megashop
+281,2024/03/06,Beatriz Costa,,notebook dell,Informatica,2,4500,0.0,PIX,completed,RJ,megashop
+282,2024/02/13,Lucas Alves,email@example.com,macbook air,eletrônicos,2,4500,,Credit Card,completed,MG,MegaShop
+283,2024/03/28,Beatriz Costa,user@domain.com,MacBook Air,informatica,2,4500,200.0,PIX,cancelled,mg,MegaShop
+284,2024-02-24 00:33,Lucas Alves,name@company.org,iPhone 13,eletrônicos,1,3500,,boleto,completed,RJ,MegaShop
+285,19-01-2024,Maria Silva,email@example.com,macbook air,eletrônicos,3,4500,0.0,PIX,cancelled,sp,MegaShop
+286,2024-03-29 21:03,Maria Silva,email@example.com,galaxy s23,eletrônicos,-1,7000,,PIX,cancelled,sp,MegaShop
+287,16/03/2024,Lucas Alves,,iphone13,eletrônicos,2,4500,200.0,Credit Card,Completed,rj,TechStore
+288,2024-02-24 08:35,Ana Souza,email@example.com,MacBook Air,eletrônicos,3,4500,100.0,credit_card,completed,RJ,TechStore
+289,2024/03/21,Beatriz Costa,user@domain.com,Galaxy S23,eletrônicos,3,7000,200.0,PIX,Completed,MG,techstore
+290,23/02/2024,Lucas Alves,name@company.org,Notebook Dell,Eletronics,-1,3500,200.0,boleto,Cancelled,sp,megashop
+291,12/03/2024,Maria Silva,name@company.org,Notebook Dell,Informatica,1,5000,,credit_card,cancelled,RJ,MegaShop
+292,2024/01/04,Lucas Alves,user@domain.com,Galaxy S23,Eletronics,3,7000,,PIX,Completed,SP,techstore
+293,2024-03-09 17:00,JOÃO SILVA,,macbook air,Informatica,1,4500,100.0,credit_card,completed,SP,megashop
+294,2024-02-12 01:05,Beatriz Costa,email@example.com,Galaxy S23,Eletronics,1,3500,100.0,pix,cancelled,rj,megashop
+295,2024-02-25 10:01,Lucas Alves,user@domain.com,iphone13,Eletronics,-1,3500,0.0,PIX,Completed,RJ,MegaShop
+296,18-03-2024,JOÃO SILVA,user@domain.com,macbook air,eletrônicos,-1,7000,,Credit Card,cancelled,MG,MegaShop
+297,2024-03-22 04:19,Maria Silva,user@domain.com,notebook dell,informatica,3,3500,100.0,PIX,Completed,RJ,techstore
+298,2024/02/14,JOÃO SILVA,name@company.org,iphone13,eletrônicos,2,4500,100.0,PIX,Completed,MG,megashop
+299,23/03/2024,Lucas Alves,user@domain.com,MacBook Air,Eletronics,3,3500,200.0,boleto,completed,mg,techstore
+300,13-01-2024,Ana Souza,,galaxy s23,informatica,1,4500,200.0,Credit Card,Cancelled,RJ,megashop
+301,2024/01/22,JOÃO SILVA,email@example.com,Notebook Dell,Informatica,2,4500,,pix,cancelled,RJ,MegaShop
+302,03/03/2024,Ana Souza,name@company.org,iphone13,Eletronicos,2,3500,200.0,credit_card,Completed,MG,megashop
+303,2024/03/16,Carlos Lima,name@company.org,Galaxy S23,informatica,1,5000,,boleto,completed,rj,TechStore
+304,20-02-2024,JOÃO SILVA,name@company.org,iphone 13,informatica,1,4500,100.0,PIX,completed,mg,megashop
+305,2024/02/15,JOÃO SILVA,email@example.com,iPhone 13,eletrônicos,-1,4500,0.0,PIX,Cancelled,rj,megashop
+306,28/02/2024,Carlos Lima,email@example.com,notebook dell,Eletronics,3,3500,200.0,PIX,Completed,MG,MegaShop
+307,18-02-2024,Beatriz Costa,,iPhone 13,informatica,-1,5000,200.0,Credit Card,cancelled,sp,techstore
+308,10/01/2024,Ana Souza,name@company.org,iphone13,eletrônicos,3,4500,100.0,pix,Cancelled,mg,TechStore
+309,2024-03-02 21:30,JOÃO SILVA,,iPhone 13,eletrônicos,-1,4500,100.0,PIX,completed,sp,TechStore
+310,2024-03-14 04:03,Lucas Alves,,galaxy s23,Eletronicos,2,5000,100.0,Credit Card,cancelled,MG,megashop
+311,02/03/2024,Lucas Alves,email@example.com,Notebook Dell,Informatica,-1,4500,100.0,PIX,Completed,sp,megashop
+312,2024-02-19 04:06,JOÃO SILVA,name@company.org,MacBook Air,informatica,1,4500,,PIX,Completed,MG,TechStore
+313,2024/01/12,Fernanda Rocha,,iPhone 13,informatica,2,3500,,pix,completed,rj,megashop
+314,14-02-2024,Fernanda Rocha,email@example.com,Galaxy S23,Eletronicos,1,7000,100.0,boleto,cancelled,RJ,techstore
+315,01/01/2024,Lucas Alves,,Notebook Dell,Informatica,1,3500,0.0,boleto,Completed,sp,megashop
+316,24-03-2024,Fernanda Rocha,email@example.com,Galaxy S23,Informatica,3,7000,200.0,PIX,cancelled,sp,MegaShop
+317,12/03/2024,Fernanda Rocha,,iphone13,eletrônicos,3,5000,200.0,pix,completed,SP,techstore
+318,2024-03-06 12:50,Fernanda Rocha,,iphone13,eletrônicos,3,3500,100.0,pix,cancelled,SP,TechStore
+319,2024/02/03,Lucas Alves,,iPhone 13,eletrônicos,1,3500,,pix,cancelled,SP,techstore
+320,2024-03-25 16:18,Ana Souza,name@company.org,Galaxy S23,Eletronicos,2,3500,100.0,Credit Card,Completed,RJ,megashop
+321,2024-02-15 21:25,Beatriz Costa,user@domain.com,galaxy s23,informatica,-1,4500,0.0,PIX,Cancelled,RJ,MegaShop
+322,29/01/2024,Carlos Lima,email@example.com,macbook air,Eletronicos,-1,7000,0.0,PIX,Completed,MG,MegaShop
+323,13-02-2024,Fernanda Rocha,,Galaxy S23,Eletronics,3,5000,,pix,cancelled,MG,TechStore
+324,2024/03/02,Carlos Lima,name@company.org,Notebook Dell,informatica,1,7000,100.0,PIX,Completed,mg,MegaShop
+325,01-02-2024,Ana Souza,name@company.org,Notebook Dell,eletrônicos,-1,5000,0.0,PIX,Cancelled,sp,techstore
+326,04/03/2024,JOÃO SILVA,name@company.org,Galaxy S23,informatica,2,4500,200.0,boleto,completed,SP,TechStore
+327,2024/01/11,Beatriz Costa,,Notebook Dell,Informatica,-1,3500,0.0,PIX,Cancelled,rj,techstore
+328,06-03-2024,Beatriz Costa,,iPhone 13,informatica,2,4500,0.0,boleto,cancelled,mg,techstore
+329,28/02/2024,Carlos Lima,user@domain.com,iphone13,Eletronics,-1,5000,0.0,boleto,Cancelled,sp,MegaShop
+330,31-01-2024,JOÃO SILVA,,notebook dell,Eletronics,3,5000,100.0,boleto,cancelled,RJ,megashop
+331,24-01-2024,Fernanda Rocha,name@company.org,notebook dell,eletrônicos,2,3500,200.0,Credit Card,completed,rj,TechStore
+332,2024/01/23,Beatriz Costa,email@example.com,iPhone 13,Informatica,2,5000,,credit_card,completed,SP,techstore
+333,2024/02/02,Ana Souza,email@example.com,macbook air,informatica,1,7000,200.0,boleto,Cancelled,SP,megashop
+334,2024/01/16,Lucas Alves,email@example.com,macbook air,Informatica,2,4500,200.0,pix,Completed,rj,MegaShop
+335,2024-02-29 20:09,Maria Silva,,iphone 13,Eletronics,2,5000,,Credit Card,Cancelled,RJ,MegaShop
+336,31-03-2024,Carlos Lima,email@example.com,iphone 13,eletrônicos,-1,5000,,credit_card,completed,mg,techstore
+337,2024-03-25 08:47,Maria Silva,,iphone13,Informatica,1,4500,100.0,PIX,Completed,SP,megashop
+338,2024/03/08,JOÃO SILVA,,Galaxy S23,Eletronics,3,4500,0.0,pix,completed,sp,techstore
+339,2024/01/04,Beatriz Costa,,MacBook Air,eletrônicos,3,5000,,PIX,completed,MG,megashop
+340,21/03/2024,Fernanda Rocha,,iphone13,Informatica,-1,5000,200.0,boleto,Cancelled,rj,MegaShop
+341,20-01-2024,Beatriz Costa,email@example.com,iPhone 13,Informatica,1,4500,200.0,pix,Cancelled,SP,megashop
+342,07-02-2024,Carlos Lima,,Galaxy S23,eletrônicos,1,5000,100.0,pix,cancelled,sp,MegaShop
+343,11-01-2024,JOÃO SILVA,email@example.com,iphone13,eletrônicos,2,5000,200.0,Credit Card,Cancelled,SP,megashop
+344,20/03/2024,Maria Silva,user@domain.com,macbook air,Eletronicos,-1,4500,200.0,Credit Card,Completed,RJ,MegaShop
+345,2024-01-17 22:28,Carlos Lima,name@company.org,Galaxy S23,Eletronics,1,4500,0.0,pix,Cancelled,rj,MegaShop
+346,2024-02-29 22:50,Ana Souza,name@company.org,notebook dell,Eletronicos,1,5000,0.0,PIX,cancelled,sp,techstore
+347,02-02-2024,JOÃO SILVA,,iPhone 13,eletrônicos,1,3500,100.0,pix,Completed,MG,techstore
+348,2024-03-01 12:43,Ana Souza,user@domain.com,MacBook Air,Eletronics,3,5000,100.0,Credit Card,Cancelled,SP,techstore
+349,2024/01/15,Beatriz Costa,name@company.org,iphone13,Informatica,-1,5000,0.0,Credit Card,Completed,SP,megashop
+350,29-03-2024,Maria Silva,name@company.org,Notebook Dell,Eletronicos,3,3500,100.0,credit_card,Cancelled,mg,techstore
+351,2024/03/30,Beatriz Costa,name@company.org,Notebook Dell,Informatica,1,4500,,Credit Card,Completed,mg,megashop
+352,2024/02/15,Beatriz Costa,,MacBook Air,eletrônicos,3,3500,,PIX,completed,MG,MegaShop
+353,11-02-2024,Ana Souza,name@company.org,galaxy s23,informatica,3,4500,0.0,boleto,cancelled,SP,megashop
+354,24-01-2024,JOÃO SILVA,user@domain.com,macbook air,Informatica,3,4500,200.0,PIX,completed,MG,MegaShop
+355,2024-02-11 13:41,Fernanda Rocha,user@domain.com,iphone 13,eletrônicos,3,3500,0.0,credit_card,completed,SP,megashop
+356,2024/01/25,JOÃO SILVA,user@domain.com,iphone13,Eletronicos,-1,7000,200.0,Credit Card,cancelled,SP,megashop
+357,2024-03-22 01:23,Lucas Alves,email@example.com,iphone13,Eletronics,-1,5000,0.0,credit_card,completed,MG,TechStore
+358,13/01/2024,Beatriz Costa,name@company.org,macbook air,Informatica,-1,4500,100.0,credit_card,Cancelled,mg,megashop
+359,2024/03/30,Lucas Alves,,iphone 13,informatica,1,4500,100.0,PIX,cancelled,RJ,MegaShop
+360,11/03/2024,Beatriz Costa,email@example.com,macbook air,eletrônicos,3,7000,,pix,Cancelled,RJ,megashop
+361,2024/02/27,Maria Silva,name@company.org,galaxy s23,eletrônicos,1,5000,0.0,Credit Card,Cancelled,SP,MegaShop
+362,2024/03/11,JOÃO SILVA,,iphone 13,Eletronics,2,3500,0.0,boleto,completed,sp,MegaShop
+363,08-02-2024,JOÃO SILVA,email@example.com,MacBook Air,informatica,-1,4500,0.0,credit_card,Cancelled,SP,megashop
+364,2024-01-11 01:58,Fernanda Rocha,,Galaxy S23,informatica,3,5000,,credit_card,cancelled,SP,MegaShop
+365,2024-03-08 01:20,Lucas Alves,name@company.org,notebook dell,Informatica,2,5000,100.0,PIX,Completed,sp,megashop
+366,2024-02-07 12:09,Beatriz Costa,,notebook dell,Eletronics,2,5000,0.0,credit_card,cancelled,MG,megashop
+367,30-03-2024,Lucas Alves,,Galaxy S23,informatica,2,7000,100.0,PIX,completed,sp,TechStore
+368,2024/02/04,Ana Souza,,Galaxy S23,Eletronics,1,3500,,boleto,Completed,RJ,techstore
+369,14/02/2024,JOÃO SILVA,user@domain.com,Notebook Dell,eletrônicos,-1,4500,,credit_card,Completed,mg,TechStore
+370,2024-02-01 19:59,Ana Souza,email@example.com,MacBook Air,Informatica,2,5000,0.0,credit_card,Cancelled,sp,techstore
+371,27-01-2024,Beatriz Costa,user@domain.com,macbook air,Eletronicos,3,7000,100.0,boleto,completed,SP,MegaShop
+372,2024-01-26 22:39,Carlos Lima,user@domain.com,galaxy s23,Eletronics,3,3500,,credit_card,Completed,RJ,megashop
+373,30/01/2024,JOÃO SILVA,user@domain.com,macbook air,Informatica,1,5000,,PIX,Completed,SP,techstore
+374,2024/03/08,Lucas Alves,user@domain.com,Notebook Dell,Eletronics,-1,7000,100.0,boleto,completed,MG,MegaShop
+375,08/01/2024,Ana Souza,name@company.org,notebook dell,eletrônicos,-1,3500,200.0,credit_card,cancelled,MG,techstore
+376,23-02-2024,Beatriz Costa,email@example.com,iphone 13,eletrônicos,2,7000,200.0,Credit Card,completed,sp,MegaShop
+377,2024/03/29,Maria Silva,name@company.org,macbook air,informatica,2,7000,100.0,credit_card,completed,RJ,techstore
+378,2024/01/04,JOÃO SILVA,,Galaxy S23,Eletronicos,-1,7000,200.0,Credit Card,completed,SP,MegaShop
+379,2024/03/18,Maria Silva,user@domain.com,MacBook Air,eletrônicos,2,4500,100.0,PIX,cancelled,mg,MegaShop
+380,24/01/2024,Maria Silva,name@company.org,notebook dell,Eletronicos,-1,4500,100.0,boleto,cancelled,sp,techstore
+381,27/01/2024,Carlos Lima,,notebook dell,Eletronicos,-1,7000,200.0,PIX,cancelled,mg,MegaShop
+382,2024-02-20 19:47,JOÃO SILVA,,macbook air,informatica,1,3500,,pix,Completed,MG,megashop
+383,2024/03/07,Fernanda Rocha,,galaxy s23,Informatica,2,5000,,Credit Card,cancelled,RJ,TechStore
+384,2024-03-29 16:57,JOÃO SILVA,user@domain.com,macbook air,eletrônicos,2,7000,,pix,cancelled,RJ,megashop
+385,2024/01/04,Lucas Alves,email@example.com,iphone 13,Eletronicos,2,7000,0.0,credit_card,Completed,mg,megashop
+386,2024-03-22 11:05,Fernanda Rocha,,iphone 13,Eletronics,-1,4500,,PIX,completed,sp,techstore
+387,2024/01/23,Lucas Alves,,iphone 13,Eletronicos,-1,5000,200.0,Credit Card,completed,SP,MegaShop
+388,02/01/2024,Beatriz Costa,name@company.org,MacBook Air,Informatica,-1,3500,,pix,cancelled,SP,TechStore
+389,2024-02-01 17:17,Lucas Alves,name@company.org,Notebook Dell,Eletronicos,2,3500,100.0,Credit Card,Completed,mg,MegaShop
+390,2024/02/12,Beatriz Costa,name@company.org,macbook air,eletrônicos,1,7000,100.0,pix,Cancelled,SP,TechStore
+391,2024/02/08,Carlos Lima,user@domain.com,iphone 13,Eletronicos,-1,3500,,boleto,Cancelled,MG,megashop
+392,08-03-2024,Lucas Alves,user@domain.com,galaxy s23,Informatica,2,3500,0.0,PIX,Cancelled,RJ,MegaShop
+393,17/01/2024,Lucas Alves,name@company.org,galaxy s23,eletrônicos,-1,7000,,credit_card,Completed,SP,megashop
+394,2024/03/21,Ana Souza,user@domain.com,macbook air,eletrônicos,2,7000,,credit_card,completed,mg,MegaShop
+395,2024/02/02,Ana Souza,user@domain.com,notebook dell,informatica,3,5000,0.0,PIX,Completed,sp,techstore
+396,12-02-2024,JOÃO SILVA,name@company.org,MacBook Air,informatica,-1,7000,0.0,boleto,cancelled,rj,TechStore
+397,2024/03/07,Maria Silva,email@example.com,iphone 13,Eletronics,3,3500,100.0,credit_card,Cancelled,rj,techstore
+398,2024-03-14 19:24,Ana Souza,email@example.com,notebook dell,Eletronicos,2,3500,200.0,pix,completed,RJ,megashop
+399,2024-02-08 06:33,Fernanda Rocha,email@example.com,Galaxy S23,Eletronicos,3,4500,0.0,pix,Completed,rj,techstore
+400,2024-01-25 10:59,Fernanda Rocha,name@company.org,macbook air,eletrônicos,-1,5000,200.0,Credit Card,Completed,rj,megashop
+401,07-03-2024,Maria Silva,email@example.com,iphone13,informatica,3,3500,0.0,boleto,Completed,MG,MegaShop
+402,2024/03/22,Fernanda Rocha,email@example.com,MacBook Air,Eletronicos,2,4500,200.0,boleto,completed,sp,MegaShop
+403,2024/01/15,JOÃO SILVA,email@example.com,galaxy s23,informatica,1,4500,200.0,Credit Card,completed,SP,MegaShop
+404,19-03-2024,Lucas Alves,user@domain.com,iPhone 13,Eletronicos,-1,3500,100.0,pix,Completed,SP,megashop
+405,20/02/2024,Lucas Alves,email@example.com,macbook air,Eletronicos,-1,5000,200.0,pix,completed,SP,megashop
+406,13/01/2024,Fernanda Rocha,name@company.org,galaxy s23,Eletronics,-1,7000,100.0,pix,completed,mg,MegaShop
+407,2024/02/11,Carlos Lima,user@domain.com,MacBook Air,eletrônicos,1,3500,,boleto,Cancelled,MG,techstore
+408,06-03-2024,Carlos Lima,email@example.com,notebook dell,eletrônicos,1,5000,0.0,PIX,completed,MG,techstore
+409,2024/03/02,Beatriz Costa,,Galaxy S23,eletrônicos,3,4500,,credit_card,cancelled,SP,megashop
+410,2024-02-11 17:06,Beatriz Costa,,iphone13,informatica,-1,4500,200.0,pix,Cancelled,rj,TechStore
+411,12-01-2024,Beatriz Costa,name@company.org,galaxy s23,Informatica,2,3500,100.0,PIX,cancelled,sp,techstore
+412,2024-03-28 10:19,Beatriz Costa,user@domain.com,macbook air,Informatica,3,7000,200.0,Credit Card,Cancelled,SP,MegaShop
+413,11/03/2024,Carlos Lima,user@domain.com,notebook dell,Eletronics,3,3500,200.0,pix,cancelled,rj,megashop
+414,10-03-2024,Fernanda Rocha,name@company.org,Notebook Dell,Informatica,2,7000,100.0,Credit Card,Cancelled,mg,techstore
+415,18/01/2024,Maria Silva,,iphone 13,Informatica,1,4500,,pix,cancelled,MG,techstore
+416,28/02/2024,Carlos Lima,name@company.org,iPhone 13,informatica,-1,7000,200.0,pix,completed,mg,MegaShop
+417,2024/02/22,Maria Silva,,MacBook Air,Eletronicos,3,3500,0.0,Credit Card,Cancelled,rj,TechStore
+418,2024-03-07 19:05,Ana Souza,email@example.com,macbook air,Eletronicos,2,7000,0.0,pix,cancelled,MG,megashop
+419,14/03/2024,Maria Silva,email@example.com,galaxy s23,informatica,-1,5000,200.0,boleto,Completed,mg,megashop
+420,15-03-2024,Maria Silva,email@example.com,iphone 13,informatica,1,5000,0.0,credit_card,Cancelled,RJ,techstore
+421,19/03/2024,Lucas Alves,name@company.org,MacBook Air,Eletronics,3,3500,0.0,Credit Card,Cancelled,mg,techstore
+422,03/03/2024,Fernanda Rocha,name@company.org,MacBook Air,Informatica,1,5000,0.0,pix,completed,mg,megashop
+423,2024-03-22 05:13,JOÃO SILVA,user@domain.com,MacBook Air,Informatica,3,3500,200.0,pix,Cancelled,rj,techstore
+424,18-02-2024,Maria Silva,name@company.org,galaxy s23,Informatica,-1,7000,200.0,pix,Cancelled,MG,TechStore
+425,2024/01/13,Ana Souza,email@example.com,iphone13,Eletronics,3,7000,200.0,PIX,cancelled,rj,techstore
+426,2024-03-27 18:49,Lucas Alves,email@example.com,iPhone 13,Eletronicos,2,5000,100.0,credit_card,cancelled,SP,TechStore
+427,2024-03-28 14:22,Maria Silva,name@company.org,iphone13,Eletronicos,2,5000,200.0,PIX,completed,MG,TechStore
+428,31/03/2024,Ana Souza,user@domain.com,galaxy s23,Informatica,2,7000,100.0,credit_card,cancelled,RJ,megashop
+429,2024/03/29,Fernanda Rocha,user@domain.com,iPhone 13,Informatica,3,5000,100.0,pix,Cancelled,SP,MegaShop
+430,03/02/2024,Lucas Alves,,MacBook Air,Eletronicos,1,7000,100.0,Credit Card,cancelled,sp,TechStore
+431,2024/02/26,Fernanda Rocha,user@domain.com,MacBook Air,Eletronicos,1,3500,0.0,pix,completed,mg,TechStore
+432,2024-01-05 21:24,Beatriz Costa,,MacBook Air,Informatica,3,4500,200.0,pix,cancelled,mg,TechStore
+433,2024/03/10,Lucas Alves,email@example.com,galaxy s23,Informatica,-1,7000,0.0,credit_card,Completed,RJ,MegaShop
+434,11-01-2024,Lucas Alves,user@domain.com,Galaxy S23,Eletronics,3,4500,100.0,pix,Completed,mg,MegaShop
+435,03/03/2024,Maria Silva,user@domain.com,Galaxy S23,Informatica,-1,4500,100.0,pix,Completed,MG,MegaShop
+436,2024-03-04 17:53,Ana Souza,email@example.com,iPhone 13,Informatica,-1,3500,0.0,credit_card,completed,mg,megashop
+437,27-03-2024,Lucas Alves,name@company.org,iPhone 13,Informatica,2,3500,0.0,PIX,Completed,sp,techstore
+438,02/01/2024,Fernanda Rocha,,iphone13,Eletronicos,1,5000,0.0,credit_card,cancelled,MG,techstore
+439,09/01/2024,Ana Souza,user@domain.com,Galaxy S23,Eletronicos,3,7000,200.0,PIX,completed,RJ,TechStore
+440,16-01-2024,JOÃO SILVA,name@company.org,iPhone 13,eletrônicos,-1,4500,200.0,credit_card,cancelled,sp,TechStore
+441,03-03-2024,Lucas Alves,email@example.com,MacBook Air,eletrônicos,1,4500,0.0,Credit Card,completed,mg,MegaShop
+442,07-03-2024,Beatriz Costa,name@company.org,iphone13,Eletronics,2,4500,0.0,boleto,cancelled,SP,techstore
+443,25/01/2024,Ana Souza,,iPhone 13,eletrônicos,1,5000,100.0,credit_card,completed,mg,megashop
+444,04/03/2024,Carlos Lima,email@example.com,galaxy s23,Eletronics,1,3500,200.0,PIX,cancelled,SP,TechStore
+445,2024-01-07 17:11,JOÃO SILVA,user@domain.com,MacBook Air,informatica,2,3500,,PIX,Cancelled,rj,techstore
+446,27/03/2024,Lucas Alves,user@domain.com,notebook dell,eletrônicos,1,5000,100.0,pix,completed,SP,megashop
+447,15/03/2024,Carlos Lima,,Notebook Dell,eletrônicos,-1,4500,100.0,pix,completed,mg,MegaShop
+448,04/02/2024,Maria Silva,email@example.com,MacBook Air,Informatica,2,3500,0.0,pix,completed,RJ,techstore
+449,07-02-2024,Fernanda Rocha,,Galaxy S23,informatica,2,4500,0.0,pix,cancelled,RJ,TechStore
+450,24/02/2024,Beatriz Costa,,iphone 13,informatica,2,4500,200.0,credit_card,cancelled,SP,TechStore
+451,2024-03-01 23:49,Carlos Lima,,MacBook Air,eletrônicos,1,7000,,credit_card,Completed,mg,megashop
+452,28-01-2024,Lucas Alves,user@domain.com,galaxy s23,eletrônicos,3,4500,0.0,pix,Completed,rj,megashop
+453,2024-01-18 22:25,Carlos Lima,user@domain.com,Notebook Dell,informatica,2,5000,,credit_card,Cancelled,rj,MegaShop
+454,2024/03/30,Maria Silva,user@domain.com,iphone13,Informatica,2,3500,200.0,boleto,cancelled,MG,TechStore
+455,16/02/2024,Beatriz Costa,email@example.com,iphone13,Informatica,1,4500,100.0,PIX,completed,mg,techstore
+456,2024-02-11 11:57,Ana Souza,user@domain.com,Notebook Dell,Informatica,3,7000,200.0,pix,Completed,rj,MegaShop
+457,2024-02-27 19:23,Carlos Lima,user@domain.com,iphone 13,Eletronics,1,4500,,credit_card,Completed,sp,MegaShop
+458,2024/01/15,Carlos Lima,user@domain.com,macbook air,eletrônicos,-1,4500,100.0,pix,Cancelled,rj,megashop
+459,2024/03/23,Carlos Lima,name@company.org,Notebook Dell,Eletronics,2,3500,0.0,pix,cancelled,rj,MegaShop
+460,13-03-2024,Ana Souza,name@company.org,galaxy s23,Eletronicos,3,4500,200.0,Credit Card,Cancelled,RJ,megashop
+461,22/01/2024,JOÃO SILVA,name@company.org,Galaxy S23,Eletronicos,2,5000,100.0,credit_card,Cancelled,MG,techstore
+462,2024/02/26,JOÃO SILVA,email@example.com,Notebook Dell,Informatica,2,4500,0.0,PIX,completed,MG,MegaShop
+463,16/01/2024,Maria Silva,email@example.com,macbook air,informatica,-1,4500,,boleto,Cancelled,rj,MegaShop
+464,2024-03-14 21:09,JOÃO SILVA,,macbook air,Eletronicos,-1,5000,0.0,boleto,Completed,rj,techstore
+465,2024/02/27,JOÃO SILVA,name@company.org,iPhone 13,Eletronicos,3,3500,100.0,PIX,cancelled,mg,TechStore
+466,06-03-2024,JOÃO SILVA,email@example.com,notebook dell,Eletronics,-1,5000,0.0,pix,Cancelled,SP,MegaShop
+467,14-02-2024,Fernanda Rocha,,MacBook Air,Eletronics,-1,3500,100.0,Credit Card,cancelled,mg,megashop
+468,18-01-2024,Fernanda Rocha,email@example.com,macbook air,Eletronics,1,4500,100.0,credit_card,cancelled,SP,TechStore
+469,22/02/2024,JOÃO SILVA,,iphone 13,Informatica,3,7000,100.0,boleto,cancelled,SP,MegaShop
+470,15/03/2024,Ana Souza,user@domain.com,galaxy s23,Informatica,-1,4500,0.0,credit_card,Cancelled,rj,techstore
+471,03-03-2024,Maria Silva,email@example.com,Notebook Dell,informatica,2,3500,0.0,pix,cancelled,RJ,megashop
+472,29/03/2024,Ana Souza,user@domain.com,MacBook Air,eletrônicos,1,5000,100.0,boleto,completed,SP,MegaShop
+473,2024-02-16 13:40,Beatriz Costa,email@example.com,Galaxy S23,eletrônicos,3,3500,200.0,credit_card,completed,MG,MegaShop
+474,2024/02/10,Fernanda Rocha,user@domain.com,iphone 13,Eletronicos,3,5000,200.0,Credit Card,Cancelled,RJ,megashop
+475,22/02/2024,Fernanda Rocha,name@company.org,Galaxy S23,informatica,2,3500,100.0,PIX,Completed,rj,megashop
+476,2024/01/10,Lucas Alves,email@example.com,Notebook Dell,eletrônicos,2,3500,,pix,Cancelled,sp,MegaShop
+477,04/01/2024,Ana Souza,name@company.org,iphone 13,eletrônicos,1,4500,100.0,Credit Card,Completed,rj,TechStore
+478,2024-01-10 00:49,Maria Silva,name@company.org,macbook air,informatica,-1,7000,0.0,credit_card,cancelled,SP,MegaShop
+479,06/01/2024,JOÃO SILVA,name@company.org,Notebook Dell,Eletronicos,1,3500,0.0,credit_card,completed,mg,MegaShop
+480,2024-03-15 11:22,Beatriz Costa,user@domain.com,Galaxy S23,eletrônicos,2,4500,0.0,boleto,completed,MG,TechStore
+481,2024-01-13 06:58,JOÃO SILVA,,Notebook Dell,Informatica,-1,5000,100.0,pix,completed,MG,techstore
+482,22/02/2024,Carlos Lima,user@domain.com,Notebook Dell,Eletronics,3,3500,,PIX,Completed,SP,MegaShop
+483,04/03/2024,Beatriz Costa,,notebook dell,Eletronics,3,7000,200.0,pix,completed,SP,megashop
+484,27-03-2024,Beatriz Costa,,iphone13,Eletronicos,1,7000,0.0,Credit Card,cancelled,rj,TechStore
+485,2024-01-22 02:23,JOÃO SILVA,,notebook dell,Informatica,2,5000,100.0,boleto,Cancelled,mg,megashop
+486,15-02-2024,Maria Silva,name@company.org,iphone13,Eletronics,-1,7000,200.0,pix,cancelled,sp,techstore
+487,04/01/2024,Carlos Lima,user@domain.com,Notebook Dell,eletrônicos,1,3500,,boleto,Completed,SP,megashop
+488,2024-02-29 06:18,Fernanda Rocha,email@example.com,iPhone 13,Informatica,-1,7000,200.0,credit_card,cancelled,rj,MegaShop
+489,18/02/2024,Carlos Lima,email@example.com,notebook dell,eletrônicos,1,3500,100.0,boleto,cancelled,rj,TechStore
+490,13-03-2024,Ana Souza,user@domain.com,MacBook Air,informatica,-1,7000,100.0,pix,Cancelled,RJ,MegaShop
+491,2024-01-08 00:37,Fernanda Rocha,email@example.com,Notebook Dell,Informatica,1,4500,200.0,credit_card,cancelled,RJ,MegaShop
+492,2024-02-22 11:03,Lucas Alves,email@example.com,iphone13,Eletronics,2,4500,100.0,credit_card,Cancelled,sp,TechStore
+493,2024-03-09 10:02,Lucas Alves,email@example.com,MacBook Air,informatica,-1,7000,,credit_card,Cancelled,rj,megashop
+494,11-02-2024,Beatriz Costa,email@example.com,Notebook Dell,eletrônicos,-1,3500,100.0,PIX,Cancelled,RJ,megashop
+495,2024-01-26 15:40,Ana Souza,email@example.com,notebook dell,eletrônicos,1,4500,200.0,PIX,Completed,mg,TechStore
+496,2024/03/16,Fernanda Rocha,name@company.org,iphone13,Eletronics,1,7000,,PIX,Cancelled,rj,MegaShop
+497,26/01/2024,Beatriz Costa,user@domain.com,MacBook Air,eletrônicos,3,7000,100.0,pix,Cancelled,mg,megashop
+498,13/03/2024,JOÃO SILVA,,iphone 13,Eletronics,1,4500,200.0,pix,cancelled,RJ,TechStore
+499,2024/03/22,Lucas Alves,name@company.org,Galaxy S23,Informatica,-1,5000,200.0,Credit Card,Completed,sp,techstore
+500,04-01-2024,Lucas Alves,,iPhone 13,eletrônicos,3,7000,,Credit Card,Cancelled,sp,TechStore
+501,2024-02-03 08:42,Fernanda Rocha,user@domain.com,iphone13,Eletronics,2,3500,,PIX,Cancelled,SP,megashop
+502,2024-02-16 21:42,Beatriz Costa,name@company.org,macbook air,Eletronicos,1,7000,100.0,PIX,Cancelled,rj,TechStore
+503,31-01-2024,JOÃO SILVA,name@company.org,iphone 13,Eletronicos,3,5000,,Credit Card,completed,RJ,megashop
+504,2024/02/22,Beatriz Costa,user@domain.com,notebook dell,Informatica,1,7000,200.0,Credit Card,Cancelled,sp,MegaShop
+505,01/03/2024,Ana Souza,user@domain.com,macbook air,Informatica,3,3500,0.0,boleto,Cancelled,mg,TechStore
+506,2024/03/09,Ana Souza,,iphone13,eletrônicos,-1,7000,0.0,boleto,completed,sp,megashop
+507,21-03-2024,Carlos Lima,user@domain.com,notebook dell,Eletronics,-1,3500,200.0,pix,Completed,sp,MegaShop
+508,2024-03-05 02:22,Lucas Alves,user@domain.com,iphone 13,Informatica,-1,5000,,Credit Card,Completed,rj,techstore
+509,21/03/2024,Fernanda Rocha,name@company.org,notebook dell,Eletronics,1,3500,100.0,pix,cancelled,mg,techstore
+510,03-02-2024,Ana Souza,user@domain.com,iphone 13,Informatica,3,5000,100.0,pix,completed,SP,TechStore
+511,2024/03/12,Lucas Alves,name@company.org,iphone 13,Eletronicos,2,3500,,pix,cancelled,MG,MegaShop
+512,20-01-2024,Fernanda Rocha,,MacBook Air,Eletronicos,2,3500,0.0,Credit Card,completed,sp,MegaShop
+513,06/02/2024,Fernanda Rocha,name@company.org,galaxy s23,eletrônicos,-1,4500,,pix,completed,rj,techstore
+514,04-01-2024,Maria Silva,email@example.com,iPhone 13,Informatica,2,7000,100.0,Credit Card,Cancelled,mg,megashop
+515,2024-03-28 06:45,Beatriz Costa,user@domain.com,iPhone 13,Eletronicos,-1,7000,200.0,boleto,completed,rj,MegaShop
+516,2024/03/18,Carlos Lima,,Notebook Dell,eletrônicos,1,3500,200.0,PIX,Completed,MG,techstore
+517,2024-02-03 05:32,Ana Souza,name@company.org,macbook air,Informatica,-1,5000,,Credit Card,Cancelled,SP,MegaShop
+518,2024/01/06,Beatriz Costa,email@example.com,galaxy s23,informatica,3,5000,,boleto,cancelled,sp,MegaShop
+519,2024-03-03 04:35,JOÃO SILVA,name@company.org,iphone 13,Eletronicos,-1,3500,100.0,pix,Cancelled,sp,megashop
+520,25-02-2024,Carlos Lima,email@example.com,MacBook Air,Eletronicos,-1,3500,,Credit Card,Completed,RJ,TechStore
+521,27/01/2024,Carlos Lima,user@domain.com,iphone13,eletrônicos,2,5000,100.0,pix,Completed,RJ,TechStore
+522,2024/02/06,JOÃO SILVA,user@domain.com,iPhone 13,Eletronicos,1,7000,200.0,pix,cancelled,rj,MegaShop
+523,17/03/2024,JOÃO SILVA,email@example.com,iPhone 13,Eletronics,3,3500,,boleto,Completed,mg,TechStore
+524,11/03/2024,Fernanda Rocha,name@company.org,notebook dell,Eletronicos,1,7000,200.0,credit_card,completed,sp,megashop
+525,21-02-2024,Lucas Alves,,galaxy s23,informatica,2,3500,200.0,Credit Card,Cancelled,mg,TechStore
+526,2024/02/17,Beatriz Costa,,notebook dell,Eletronicos,-1,7000,,pix,Cancelled,MG,techstore
+527,25/02/2024,Lucas Alves,,iphone 13,Informatica,1,3500,200.0,PIX,Completed,RJ,megashop
+528,2024/02/25,Fernanda Rocha,name@company.org,Galaxy S23,informatica,-1,5000,100.0,pix,Cancelled,MG,TechStore
+529,2024-03-11 02:58,Carlos Lima,,galaxy s23,Eletronics,1,3500,,boleto,Completed,MG,TechStore
+530,2024-01-15 23:42,Maria Silva,,notebook dell,Eletronics,-1,4500,100.0,boleto,cancelled,mg,megashop
+531,2024/03/20,Fernanda Rocha,user@domain.com,iphone13,Informatica,2,4500,100.0,PIX,Completed,SP,megashop
+532,2024/01/15,Beatriz Costa,,Notebook Dell,Informatica,-1,7000,,boleto,Completed,sp,techstore
+533,02-01-2024,Lucas Alves,name@company.org,iphone 13,eletrônicos,1,4500,0.0,pix,completed,SP,MegaShop
+534,29/02/2024,Lucas Alves,name@company.org,MacBook Air,Informatica,-1,3500,0.0,pix,Completed,rj,techstore
+535,2024-01-26 09:36,Lucas Alves,user@domain.com,notebook dell,Informatica,-1,3500,200.0,pix,Cancelled,SP,megashop
+536,21-02-2024,Beatriz Costa,user@domain.com,Notebook Dell,informatica,-1,4500,0.0,credit_card,Cancelled,mg,megashop
+537,01/03/2024,Ana Souza,user@domain.com,Galaxy S23,Informatica,3,7000,,boleto,cancelled,sp,techstore
+538,16-03-2024,Fernanda Rocha,,Notebook Dell,Informatica,-1,4500,200.0,Credit Card,completed,RJ,TechStore
+539,2024-03-26 15:08,Fernanda Rocha,,notebook dell,Informatica,2,4500,100.0,boleto,completed,sp,TechStore
+540,2024-01-03 11:56,Fernanda Rocha,name@company.org,iphone13,Eletronics,3,5000,100.0,pix,Completed,MG,techstore
+541,2024-01-16 17:14,Fernanda Rocha,email@example.com,macbook air,Eletronics,-1,5000,200.0,Credit Card,Completed,mg,TechStore
+542,2024-02-26 14:53,JOÃO SILVA,user@domain.com,iphone13,eletrônicos,1,3500,0.0,boleto,completed,mg,MegaShop
+543,2024/03/31,Fernanda Rocha,email@example.com,iphone 13,Eletronicos,-1,3500,100.0,Credit Card,cancelled,rj,TechStore
+544,2024/02/01,Lucas Alves,email@example.com,notebook dell,Eletronics,3,4500,0.0,Credit Card,completed,MG,megashop
+545,2024/01/30,Maria Silva,,MacBook Air,eletrônicos,-1,7000,,credit_card,Completed,SP,MegaShop
+546,2024-02-10 12:49,Lucas Alves,,iphone 13,informatica,2,7000,0.0,credit_card,Cancelled,rj,megashop
+547,2024/03/28,Beatriz Costa,user@domain.com,iphone 13,Informatica,3,5000,200.0,pix,completed,MG,megashop
+548,2024-03-30 11:56,Beatriz Costa,user@domain.com,Notebook Dell,Informatica,-1,4500,200.0,Credit Card,Cancelled,sp,TechStore
+549,2024/03/06,JOÃO SILVA,user@domain.com,galaxy s23,Informatica,3,4500,0.0,PIX,Completed,mg,TechStore
+550,17-02-2024,Ana Souza,user@domain.com,iPhone 13,Informatica,3,3500,0.0,boleto,completed,mg,techstore
+551,2024/02/14,Beatriz Costa,user@domain.com,Galaxy S23,Eletronics,2,7000,100.0,pix,Completed,sp,megashop
+552,22/02/2024,Carlos Lima,,iphone13,Eletronics,1,7000,100.0,PIX,cancelled,MG,megashop
+553,03/02/2024,JOÃO SILVA,,macbook air,eletrônicos,-1,7000,,pix,cancelled,sp,TechStore
+554,2024-03-29 06:29,Beatriz Costa,email@example.com,notebook dell,Eletronicos,-1,3500,100.0,credit_card,Cancelled,MG,MegaShop
+555,2024/01/06,Ana Souza,email@example.com,MacBook Air,Eletronicos,1,5000,200.0,Credit Card,completed,MG,megashop
+556,2024-01-07 09:56,Maria Silva,,macbook air,Eletronics,3,4500,100.0,credit_card,Completed,rj,megashop
+557,14/03/2024,Fernanda Rocha,,iphone 13,informatica,-1,5000,,pix,cancelled,mg,megashop
+558,20-01-2024,Ana Souza,name@company.org,macbook air,Eletronicos,1,7000,,pix,Cancelled,mg,TechStore
+559,2024-01-22 22:01,Beatriz Costa,name@company.org,macbook air,eletrônicos,3,3500,0.0,pix,Completed,SP,techstore
+560,2024/01/03,Carlos Lima,user@domain.com,iPhone 13,Informatica,2,4500,,credit_card,Cancelled,rj,techstore
+561,2024-02-23 00:55,Maria Silva,user@domain.com,macbook air,eletrônicos,3,7000,200.0,boleto,completed,sp,MegaShop
+562,12/01/2024,Maria Silva,email@example.com,iPhone 13,Eletronics,-1,4500,0.0,pix,Completed,RJ,techstore
+563,22/02/2024,Fernanda Rocha,name@company.org,Galaxy S23,Informatica,-1,3500,0.0,PIX,cancelled,SP,MegaShop
+564,08-01-2024,Lucas Alves,user@domain.com,Galaxy S23,Eletronicos,-1,3500,,boleto,Completed,sp,techstore
+565,2024/02/08,Beatriz Costa,name@company.org,iphone 13,eletrônicos,-1,3500,100.0,PIX,cancelled,MG,megashop
+566,2024-01-06 00:52,Carlos Lima,user@domain.com,galaxy s23,informatica,-1,5000,100.0,boleto,cancelled,RJ,techstore
+567,2024-03-15 16:18,Carlos Lima,email@example.com,iphone13,eletrônicos,1,4500,0.0,PIX,Cancelled,rj,techstore
+568,2024/03/19,JOÃO SILVA,,Notebook Dell,Eletronics,3,5000,200.0,Credit Card,cancelled,MG,MegaShop
+569,03/01/2024,Carlos Lima,user@domain.com,macbook air,Informatica,1,7000,0.0,pix,Completed,mg,TechStore
+570,2024/03/09,Carlos Lima,,iphone 13,Eletronicos,-1,3500,200.0,credit_card,cancelled,RJ,techstore
+571,2024-02-26 00:14,Fernanda Rocha,name@company.org,galaxy s23,eletrônicos,1,5000,200.0,Credit Card,cancelled,RJ,TechStore
+572,2024-02-05 15:57,Fernanda Rocha,,galaxy s23,informatica,2,3500,100.0,PIX,cancelled,sp,techstore
+573,25/03/2024,Ana Souza,user@domain.com,Galaxy S23,informatica,2,3500,100.0,boleto,completed,mg,TechStore
+574,2024-03-29 21:34,Fernanda Rocha,,Notebook Dell,Informatica,3,7000,0.0,pix,Cancelled,SP,megashop
+575,04-03-2024,Beatriz Costa,email@example.com,MacBook Air,Eletronics,1,4500,0.0,credit_card,cancelled,sp,MegaShop
+576,11/01/2024,JOÃO SILVA,user@domain.com,iphone 13,Eletronics,1,4500,,boleto,Completed,mg,TechStore
+577,2024-01-04 15:27,Carlos Lima,name@company.org,Galaxy S23,Eletronics,1,5000,200.0,credit_card,Cancelled,MG,techstore
+578,2024-01-10 19:39,Maria Silva,user@domain.com,iPhone 13,Informatica,-1,3500,,boleto,Completed,sp,TechStore
+579,2024-02-26 01:19,Ana Souza,user@domain.com,notebook dell,Informatica,-1,3500,0.0,credit_card,cancelled,sp,TechStore
+580,28-02-2024,Beatriz Costa,user@domain.com,Notebook Dell,informatica,-1,3500,200.0,Credit Card,Completed,SP,TechStore
+581,17-03-2024,Carlos Lima,email@example.com,MacBook Air,eletrônicos,2,4500,200.0,Credit Card,completed,SP,TechStore
+582,17/01/2024,Carlos Lima,name@company.org,galaxy s23,informatica,-1,5000,200.0,boleto,Cancelled,RJ,TechStore
+583,07-03-2024,Ana Souza,user@domain.com,Galaxy S23,eletrônicos,2,3500,100.0,Credit Card,Completed,RJ,techstore
+584,26-03-2024,Ana Souza,email@example.com,iphone 13,Eletronicos,-1,5000,200.0,pix,Completed,rj,techstore
+585,01-01-2024,Lucas Alves,name@company.org,Notebook Dell,Informatica,2,7000,100.0,Credit Card,cancelled,sp,TechStore
+586,2024/02/16,Carlos Lima,name@company.org,Galaxy S23,informatica,3,3500,0.0,boleto,Completed,SP,techstore
+587,26/01/2024,JOÃO SILVA,email@example.com,Galaxy S23,Eletronicos,2,5000,100.0,Credit Card,Cancelled,SP,TechStore
+588,27-03-2024,JOÃO SILVA,email@example.com,Notebook Dell,Eletronics,1,5000,100.0,Credit Card,cancelled,mg,TechStore
+589,2024/01/16,Ana Souza,,notebook dell,eletrônicos,2,4500,100.0,credit_card,completed,MG,MegaShop
+590,20/01/2024,Lucas Alves,,iphone13,Informatica,1,5000,100.0,PIX,Completed,sp,megashop
+591,2024/03/23,Beatriz Costa,email@example.com,MacBook Air,Informatica,-1,7000,100.0,pix,Cancelled,MG,megashop
+592,22-03-2024,Fernanda Rocha,name@company.org,Galaxy S23,Informatica,1,4500,100.0,Credit Card,Cancelled,rj,megashop
+593,2024-03-14 05:59,Ana Souza,name@company.org,MacBook Air,informatica,3,5000,0.0,boleto,completed,MG,TechStore
+594,29-02-2024,Carlos Lima,,Notebook Dell,Informatica,3,7000,,boleto,Cancelled,rj,TechStore
+595,2024/01/23,Fernanda Rocha,user@domain.com,macbook air,informatica,3,3500,200.0,PIX,Completed,RJ,techstore
+596,13/01/2024,Lucas Alves,email@example.com,Notebook Dell,Eletronics,3,3500,100.0,boleto,Cancelled,sp,techstore
+597,10-03-2024,Fernanda Rocha,,iPhone 13,Informatica,3,5000,200.0,PIX,completed,rj,techstore
+598,30-01-2024,Ana Souza,,iphone13,Eletronics,2,7000,100.0,Credit Card,cancelled,mg,megashop
+599,2024/01/27,Lucas Alves,name@company.org,iPhone 13,Informatica,1,5000,100.0,boleto,Cancelled,sp,megashop
+600,2024-02-24 21:48,JOÃO SILVA,user@domain.com,iphone 13,Eletronics,-1,5000,200.0,PIX,cancelled,rj,techstore
+601,2024/02/20,Beatriz Costa,user@domain.com,MacBook Air,Eletronics,-1,4500,,credit_card,completed,SP,techstore
+602,2024-01-05 22:38,Carlos Lima,name@company.org,galaxy s23,eletrônicos,-1,3500,100.0,Credit Card,Cancelled,mg,TechStore
+603,28-02-2024,JOÃO SILVA,,iphone13,eletrônicos,1,4500,200.0,PIX,cancelled,rj,TechStore
+604,19/02/2024,Beatriz Costa,,galaxy s23,informatica,2,5000,,Credit Card,cancelled,RJ,techstore
+605,01-01-2024,Carlos Lima,email@example.com,MacBook Air,informatica,1,7000,100.0,credit_card,Completed,RJ,megashop
+606,14/02/2024,JOÃO SILVA,,notebook dell,Informatica,3,7000,100.0,pix,completed,mg,TechStore
+607,2024-02-20 22:02,Lucas Alves,email@example.com,Galaxy S23,Informatica,2,4500,200.0,pix,Completed,RJ,TechStore
+608,2024/01/14,JOÃO SILVA,name@company.org,macbook air,Eletronicos,3,7000,,pix,Completed,SP,megashop
+609,2024-02-18 10:47,Ana Souza,user@domain.com,iphone13,eletrônicos,-1,4500,,boleto,cancelled,rj,megashop
+610,2024/01/09,Fernanda Rocha,,iphone 13,eletrônicos,2,7000,100.0,credit_card,Completed,sp,MegaShop
+611,2024/01/16,JOÃO SILVA,user@domain.com,MacBook Air,Eletronics,-1,4500,0.0,Credit Card,completed,mg,TechStore
+612,2024/03/27,Carlos Lima,,iPhone 13,informatica,-1,3500,0.0,credit_card,Completed,rj,techstore
+613,01-02-2024,Maria Silva,user@domain.com,iPhone 13,Eletronics,2,4500,0.0,Credit Card,Completed,sp,TechStore
+614,2024/03/26,Ana Souza,user@domain.com,macbook air,eletrônicos,2,3500,,PIX,completed,MG,megashop
+615,24/02/2024,Maria Silva,email@example.com,notebook dell,Eletronics,2,3500,200.0,credit_card,cancelled,sp,megashop
+616,29/01/2024,Carlos Lima,user@domain.com,galaxy s23,informatica,3,5000,0.0,pix,Completed,mg,techstore
+617,02/02/2024,Lucas Alves,email@example.com,Notebook Dell,Informatica,3,7000,100.0,credit_card,Cancelled,SP,megashop
+618,2024-02-18 16:40,Ana Souza,user@domain.com,Galaxy S23,Informatica,2,3500,100.0,Credit Card,Completed,SP,techstore
+619,2024-02-17 15:18,JOÃO SILVA,name@company.org,MacBook Air,Eletronics,2,4500,,Credit Card,Cancelled,RJ,TechStore
+620,2024/03/07,JOÃO SILVA,email@example.com,Galaxy S23,informatica,3,3500,100.0,credit_card,completed,mg,techstore
+621,2024-03-18 12:33,Fernanda Rocha,user@domain.com,MacBook Air,Eletronicos,3,4500,,Credit Card,Completed,mg,techstore
+622,27-01-2024,Lucas Alves,user@domain.com,MacBook Air,Eletronics,2,4500,100.0,Credit Card,completed,sp,megashop
+623,2024/01/23,Fernanda Rocha,name@company.org,MacBook Air,Eletronicos,3,5000,,boleto,cancelled,rj,techstore
+624,01-03-2024,Carlos Lima,user@domain.com,iphone13,Eletronics,-1,4500,,PIX,completed,MG,techstore
+625,02-02-2024,Maria Silva,,Notebook Dell,eletrônicos,3,7000,200.0,pix,completed,sp,techstore
+626,01-01-2024,Lucas Alves,,Notebook Dell,Informatica,3,7000,,pix,Cancelled,mg,TechStore
+627,22-02-2024,Ana Souza,name@company.org,Notebook Dell,informatica,1,7000,100.0,pix,Cancelled,mg,TechStore
+628,2024-03-24 12:59,Fernanda Rocha,,Notebook Dell,Eletronicos,-1,4500,100.0,Credit Card,Cancelled,MG,megashop
+629,2024-03-28 04:16,Lucas Alves,user@domain.com,notebook dell,Informatica,2,4500,0.0,PIX,Completed,MG,techstore
+630,2024/02/24,Lucas Alves,,notebook dell,Eletronicos,-1,5000,200.0,credit_card,Cancelled,sp,MegaShop
+631,2024-01-27 23:25,Maria Silva,,iphone13,Informatica,3,3500,100.0,PIX,cancelled,mg,MegaShop
+632,25-02-2024,JOÃO SILVA,name@company.org,macbook air,Eletronicos,3,4500,100.0,pix,completed,sp,techstore
+633,2024-01-08 23:11,Fernanda Rocha,,iphone 13,Eletronicos,2,5000,,boleto,Completed,rj,TechStore
+634,2024-02-05 02:21,Maria Silva,,iPhone 13,Eletronics,1,4500,,credit_card,Completed,SP,techstore
+635,07-03-2024,Ana Souza,email@example.com,Notebook Dell,Eletronics,3,7000,,boleto,completed,RJ,megashop
+636,18-02-2024,Fernanda Rocha,user@domain.com,notebook dell,eletrônicos,3,5000,0.0,credit_card,Completed,MG,MegaShop
+637,2024-03-30 07:23,Lucas Alves,name@company.org,Notebook Dell,Eletronicos,-1,7000,,boleto,Completed,mg,MegaShop
+638,27-03-2024,Carlos Lima,email@example.com,iphone13,Informatica,-1,7000,0.0,boleto,completed,mg,techstore
+639,2024/03/07,Fernanda Rocha,user@domain.com,macbook air,Informatica,1,4500,,Credit Card,cancelled,SP,megashop
+640,2024-03-25 17:15,Carlos Lima,user@domain.com,iPhone 13,eletrônicos,2,4500,100.0,boleto,cancelled,RJ,techstore
+641,2024/02/02,Fernanda Rocha,user@domain.com,Galaxy S23,informatica,1,4500,,PIX,Completed,mg,MegaShop
+642,2024/02/18,Maria Silva,name@company.org,galaxy s23,Eletronicos,-1,7000,100.0,credit_card,Completed,RJ,techstore
+643,2024/01/15,Maria Silva,user@domain.com,macbook air,eletrônicos,2,5000,,pix,cancelled,RJ,MegaShop
+644,27-03-2024,Ana Souza,user@domain.com,iphone 13,Eletronics,2,3500,,Credit Card,cancelled,mg,megashop
+645,2024-01-19 19:18,Ana Souza,email@example.com,MacBook Air,eletrônicos,2,3500,200.0,pix,Cancelled,mg,megashop
+646,08-01-2024,Lucas Alves,name@company.org,notebook dell,Eletronics,2,4500,0.0,Credit Card,Completed,MG,megashop
+647,2024-02-13 13:43,Beatriz Costa,,galaxy s23,Eletronics,-1,5000,,Credit Card,cancelled,SP,techstore
+648,11/02/2024,Carlos Lima,name@company.org,MacBook Air,Eletronics,1,5000,,Credit Card,completed,sp,techstore
+649,24/03/2024,Maria Silva,,iphone13,Eletronics,1,4500,,pix,completed,SP,TechStore
+650,2024-03-06 20:21,Maria Silva,name@company.org,Galaxy S23,Informatica,-1,4500,,pix,Cancelled,mg,techstore
+651,24-03-2024,Ana Souza,email@example.com,iPhone 13,Eletronicos,1,7000,,credit_card,Completed,SP,megashop
+652,2024-03-23 21:58,Fernanda Rocha,email@example.com,iphone 13,Informatica,2,3500,,pix,cancelled,RJ,techstore
+653,13-01-2024,Maria Silva,,macbook air,informatica,2,7000,0.0,PIX,Completed,sp,TechStore
+654,2024-01-24 19:44,Maria Silva,email@example.com,iphone 13,informatica,2,3500,,Credit Card,completed,SP,MegaShop
+655,2024-01-05 02:07,JOÃO SILVA,,galaxy s23,Eletronicos,3,5000,100.0,PIX,Cancelled,mg,megashop
+656,2024-01-18 18:31,JOÃO SILVA,user@domain.com,iPhone 13,eletrônicos,3,5000,100.0,Credit Card,Cancelled,sp,techstore
+657,2024-03-18 17:13,Beatriz Costa,,galaxy s23,Eletronics,3,5000,100.0,pix,completed,rj,megashop
+658,2024/01/11,Lucas Alves,user@domain.com,Galaxy S23,Eletronics,-1,4500,100.0,PIX,completed,rj,techstore
+659,2024-02-10 13:24,Beatriz Costa,email@example.com,iphone13,informatica,1,4500,0.0,pix,Completed,RJ,TechStore
+660,2024-02-16 10:49,Maria Silva,email@example.com,notebook dell,eletrônicos,3,4500,100.0,pix,Completed,SP,techstore
+661,2024/03/08,Beatriz Costa,email@example.com,galaxy s23,informatica,3,7000,0.0,credit_card,Completed,sp,MegaShop
+662,2024-02-19 05:22,Lucas Alves,email@example.com,macbook air,eletrônicos,-1,7000,100.0,Credit Card,completed,rj,MegaShop
+663,07/01/2024,Carlos Lima,,Notebook Dell,Informatica,3,4500,,PIX,Cancelled,RJ,megashop
+664,07-03-2024,Fernanda Rocha,email@example.com,Notebook Dell,Eletronicos,2,5000,0.0,credit_card,Completed,mg,techstore
+665,2024-01-12 05:36,Carlos Lima,,macbook air,eletrônicos,1,3500,200.0,pix,cancelled,MG,TechStore
+666,21/02/2024,Lucas Alves,email@example.com,macbook air,informatica,2,3500,,credit_card,cancelled,sp,techstore
+667,23-01-2024,Carlos Lima,,iphone 13,Eletronics,2,5000,0.0,credit_card,Cancelled,mg,techstore
+668,10/03/2024,Maria Silva,email@example.com,notebook dell,eletrônicos,3,7000,200.0,boleto,Completed,rj,megashop
+669,2024-01-08 11:00,Maria Silva,email@example.com,Notebook Dell,eletrônicos,-1,5000,200.0,pix,Cancelled,SP,TechStore
+670,25-02-2024,Maria Silva,user@domain.com,iphone 13,Eletronics,1,4500,,Credit Card,cancelled,rj,MegaShop
+671,08-02-2024,JOÃO SILVA,,iphone 13,Eletronics,2,5000,0.0,pix,Completed,RJ,techstore
+672,2024/01/15,Maria Silva,,iphone 13,eletrônicos,1,4500,,pix,Cancelled,SP,megashop
+673,03/03/2024,Maria Silva,,iphone13,Eletronicos,2,5000,,Credit Card,completed,RJ,TechStore
+674,28-03-2024,Ana Souza,,galaxy s23,Informatica,3,7000,0.0,credit_card,cancelled,sp,techstore
+675,06-03-2024,JOÃO SILVA,name@company.org,MacBook Air,Eletronicos,3,3500,200.0,PIX,completed,sp,techstore
+676,30/01/2024,Carlos Lima,name@company.org,iPhone 13,informatica,-1,3500,200.0,Credit Card,Completed,SP,megashop
+677,22-02-2024,Maria Silva,,macbook air,Informatica,2,4500,200.0,credit_card,Cancelled,SP,MegaShop
+678,16/02/2024,Maria Silva,user@domain.com,iPhone 13,Eletronicos,-1,4500,200.0,boleto,completed,RJ,megashop
+679,2024/02/05,Ana Souza,,galaxy s23,Eletronicos,-1,4500,200.0,credit_card,Completed,mg,techstore
+680,12/02/2024,Beatriz Costa,email@example.com,notebook dell,Eletronicos,3,5000,100.0,credit_card,completed,mg,TechStore
+681,2024-01-06 18:58,Beatriz Costa,user@domain.com,Notebook Dell,Eletronics,2,4500,,pix,completed,MG,techstore
+682,06-01-2024,Lucas Alves,email@example.com,iphone13,Informatica,-1,5000,200.0,credit_card,cancelled,rj,TechStore
+683,22/01/2024,Lucas Alves,user@domain.com,notebook dell,Informatica,2,5000,0.0,PIX,Completed,sp,megashop
+684,06/03/2024,Maria Silva,name@company.org,iphone 13,informatica,-1,7000,200.0,Credit Card,Completed,MG,megashop
+685,2024/03/05,Beatriz Costa,email@example.com,iphone13,eletrônicos,3,5000,100.0,Credit Card,Completed,MG,techstore
+686,2024-02-07 01:40,Lucas Alves,email@example.com,Galaxy S23,eletrônicos,2,5000,100.0,PIX,Completed,SP,MegaShop
+687,21-03-2024,Beatriz Costa,name@company.org,galaxy s23,Eletronics,3,3500,200.0,credit_card,Completed,RJ,techstore
+688,05/02/2024,Fernanda Rocha,email@example.com,MacBook Air,eletrônicos,1,3500,,boleto,Cancelled,sp,megashop
+689,2024-01-20 14:14,Carlos Lima,,iphone 13,Informatica,-1,5000,100.0,Credit Card,completed,sp,megashop
+690,24-01-2024,Lucas Alves,name@company.org,Galaxy S23,Eletronicos,1,5000,100.0,Credit Card,Completed,rj,techstore
+691,28-02-2024,Carlos Lima,user@domain.com,iPhone 13,Eletronicos,1,4500,0.0,credit_card,Completed,sp,techstore
+692,2024-01-11 08:09,JOÃO SILVA,email@example.com,iphone 13,Informatica,1,3500,0.0,PIX,cancelled,sp,MegaShop
+693,2024-02-12 15:09,Fernanda Rocha,user@domain.com,iPhone 13,Eletronicos,2,3500,200.0,PIX,Cancelled,SP,megashop
+694,19-01-2024,JOÃO SILVA,,Notebook Dell,Eletronics,2,3500,100.0,Credit Card,cancelled,mg,TechStore
+695,2024-03-03 05:07,Beatriz Costa,email@example.com,Notebook Dell,Eletronicos,2,3500,200.0,boleto,Completed,SP,techstore
+696,2024/01/23,Beatriz Costa,name@company.org,galaxy s23,Eletronics,3,4500,,credit_card,Cancelled,rj,MegaShop
+697,2024/02/03,JOÃO SILVA,name@company.org,notebook dell,Informatica,1,3500,100.0,pix,Completed,SP,megashop
+698,2024/02/05,Ana Souza,,MacBook Air,Informatica,3,4500,100.0,pix,cancelled,MG,MegaShop
+699,18-01-2024,Beatriz Costa,,macbook air,eletrônicos,2,7000,,pix,Completed,MG,megashop
+700,2024-03-08 18:49,JOÃO SILVA,email@example.com,iPhone 13,Eletronics,2,3500,100.0,PIX,cancelled,sp,TechStore
+701,08-01-2024,JOÃO SILVA,name@company.org,Galaxy S23,eletrônicos,2,5000,,credit_card,completed,SP,techstore
+702,2024-02-18 23:01,Carlos Lima,user@domain.com,iphone 13,Eletronicos,-1,5000,0.0,Credit Card,Cancelled,sp,TechStore
+703,01/02/2024,Lucas Alves,,macbook air,Eletronics,-1,4500,100.0,pix,cancelled,mg,MegaShop
+704,2024-02-26 20:44,Lucas Alves,name@company.org,iPhone 13,informatica,1,5000,0.0,Credit Card,completed,SP,megashop
+705,24-02-2024,JOÃO SILVA,name@company.org,galaxy s23,Eletronicos,-1,5000,200.0,PIX,cancelled,sp,techstore
+706,21-02-2024,Carlos Lima,user@domain.com,Notebook Dell,Informatica,2,7000,100.0,pix,completed,SP,MegaShop
+707,2024/03/23,Beatriz Costa,user@domain.com,Notebook Dell,Eletronicos,3,3500,0.0,Credit Card,Cancelled,sp,TechStore
+708,2024-01-09 06:38,JOÃO SILVA,name@company.org,galaxy s23,Eletronicos,1,5000,100.0,PIX,Completed,MG,megashop
+709,2024/01/06,Carlos Lima,email@example.com,macbook air,eletrônicos,1,5000,0.0,boleto,cancelled,mg,MegaShop
+710,17/01/2024,Maria Silva,user@domain.com,notebook dell,Informatica,1,5000,,PIX,Completed,RJ,techstore
+711,20/01/2024,Fernanda Rocha,name@company.org,iphone 13,informatica,1,3500,100.0,PIX,Cancelled,rj,techstore
+712,13/02/2024,Beatriz Costa,name@company.org,iphone13,eletrônicos,-1,3500,,PIX,cancelled,SP,TechStore
+713,2024/01/19,JOÃO SILVA,,galaxy s23,eletrônicos,1,7000,0.0,credit_card,Cancelled,MG,MegaShop
+714,2024/02/15,Fernanda Rocha,,MacBook Air,eletrônicos,2,7000,200.0,credit_card,cancelled,SP,MegaShop
+715,2024/02/06,Maria Silva,email@example.com,notebook dell,informatica,2,7000,200.0,pix,Cancelled,mg,TechStore
+716,2024/03/20,Carlos Lima,user@domain.com,iphone 13,informatica,2,3500,100.0,pix,Completed,sp,megashop
+717,2024-02-29 21:05,Maria Silva,,iphone 13,Eletronicos,3,7000,,pix,cancelled,sp,megashop
+718,2024-02-12 02:20,Ana Souza,,MacBook Air,Eletronicos,3,7000,100.0,PIX,completed,rj,techstore
+719,22-03-2024,Carlos Lima,email@example.com,Galaxy S23,Eletronicos,1,7000,0.0,Credit Card,Completed,mg,megashop
+720,2024/02/04,Carlos Lima,user@domain.com,iphone13,Eletronics,2,3500,100.0,pix,cancelled,MG,techstore
+721,2024/03/26,JOÃO SILVA,email@example.com,Galaxy S23,Eletronics,1,3500,,pix,cancelled,rj,techstore
+722,30/03/2024,Ana Souza,user@domain.com,Notebook Dell,Eletronicos,-1,3500,100.0,Credit Card,cancelled,sp,megashop
+723,10/02/2024,Lucas Alves,,MacBook Air,informatica,-1,5000,0.0,credit_card,Completed,sp,techstore
+724,23/02/2024,JOÃO SILVA,email@example.com,iPhone 13,Eletronics,2,7000,100.0,boleto,Completed,RJ,MegaShop
+725,2024/03/05,Ana Souza,,macbook air,Informatica,-1,7000,,PIX,Cancelled,SP,techstore
+726,2024/02/28,Fernanda Rocha,,notebook dell,Eletronics,2,4500,,PIX,Completed,SP,TechStore
+727,12-01-2024,Beatriz Costa,user@domain.com,iPhone 13,Eletronics,-1,3500,,pix,completed,sp,megashop
+728,11-03-2024,Carlos Lima,email@example.com,notebook dell,Eletronicos,2,7000,0.0,boleto,completed,MG,MegaShop
+729,04-02-2024,Maria Silva,user@domain.com,iPhone 13,Eletronicos,3,7000,100.0,Credit Card,Cancelled,MG,MegaShop
+730,12-02-2024,Fernanda Rocha,name@company.org,iPhone 13,informatica,-1,4500,,pix,completed,mg,megashop
+731,2024-01-23 12:57,Lucas Alves,name@company.org,iphone 13,informatica,3,4500,,credit_card,cancelled,mg,MegaShop
+732,11-03-2024,Maria Silva,user@domain.com,iphone 13,Eletronicos,2,3500,0.0,PIX,Completed,MG,megashop
+733,04/01/2024,Lucas Alves,name@company.org,Galaxy S23,Eletronics,2,7000,200.0,Credit Card,completed,mg,megashop
+734,2024-02-03 21:03,Maria Silva,user@domain.com,MacBook Air,informatica,3,3500,100.0,credit_card,Completed,sp,MegaShop
+735,03-02-2024,Maria Silva,name@company.org,MacBook Air,Eletronicos,1,7000,200.0,pix,Completed,rj,TechStore
+736,27/01/2024,Ana Souza,name@company.org,iPhone 13,eletrônicos,-1,5000,,PIX,Completed,SP,MegaShop
+737,14/02/2024,Beatriz Costa,user@domain.com,iPhone 13,informatica,1,4500,200.0,credit_card,completed,sp,MegaShop
+738,15/01/2024,Ana Souza,user@domain.com,galaxy s23,Informatica,3,4500,100.0,Credit Card,Completed,RJ,MegaShop
+739,2024/02/29,JOÃO SILVA,name@company.org,Galaxy S23,Eletronics,-1,7000,,pix,Completed,MG,MegaShop
+740,2024/01/22,Fernanda Rocha,,Notebook Dell,informatica,-1,7000,,credit_card,cancelled,rj,techstore
+741,2024/03/13,Beatriz Costa,user@domain.com,notebook dell,Eletronics,1,7000,100.0,PIX,Cancelled,rj,TechStore
+742,15/01/2024,Maria Silva,email@example.com,Galaxy S23,Eletronics,3,7000,100.0,boleto,completed,RJ,TechStore
+743,2024/01/02,JOÃO SILVA,,macbook air,Eletronicos,1,5000,100.0,pix,Cancelled,MG,techstore
+744,2024/03/08,Fernanda Rocha,,Notebook Dell,eletrônicos,3,3500,,Credit Card,Completed,rj,megashop
+745,2024/01/06,Beatriz Costa,name@company.org,notebook dell,eletrônicos,1,3500,,PIX,Completed,RJ,TechStore
+746,2024-03-23 18:00,Beatriz Costa,,macbook air,Eletronicos,-1,5000,100.0,boleto,Completed,SP,megashop
+747,13-01-2024,Maria Silva,email@example.com,macbook air,Eletronics,3,5000,200.0,pix,Completed,rj,MegaShop
+748,30/03/2024,Maria Silva,user@domain.com,iPhone 13,eletrônicos,1,5000,0.0,credit_card,Cancelled,mg,megashop
+749,2024/01/29,Fernanda Rocha,user@domain.com,iPhone 13,Eletronicos,2,5000,0.0,credit_card,Cancelled,SP,MegaShop
+750,12-02-2024,Maria Silva,name@company.org,iphone 13,Eletronics,-1,5000,100.0,Credit Card,cancelled,mg,megashop
+751,2024/03/26,Fernanda Rocha,email@example.com,MacBook Air,eletrônicos,2,7000,,credit_card,Cancelled,RJ,TechStore
+752,15-02-2024,Maria Silva,user@domain.com,Galaxy S23,Eletronicos,2,4500,0.0,Credit Card,cancelled,rj,techstore
+753,03/03/2024,Fernanda Rocha,,macbook air,Eletronicos,2,5000,200.0,Credit Card,completed,RJ,megashop
+754,2024/02/27,Carlos Lima,user@domain.com,iphone 13,Eletronics,2,7000,100.0,PIX,Completed,sp,megashop
+755,2024/01/14,Maria Silva,name@company.org,MacBook Air,informatica,2,3500,,pix,Cancelled,RJ,TechStore
+756,11-03-2024,Beatriz Costa,,Notebook Dell,Eletronicos,-1,4500,100.0,pix,Cancelled,RJ,TechStore
+757,07-01-2024,JOÃO SILVA,name@company.org,galaxy s23,informatica,-1,4500,200.0,PIX,cancelled,MG,megashop
+758,2024-01-14 21:03,Maria Silva,user@domain.com,galaxy s23,eletrônicos,2,3500,100.0,credit_card,Completed,RJ,techstore
+759,20/03/2024,Lucas Alves,user@domain.com,galaxy s23,Informatica,-1,7000,,Credit Card,completed,sp,MegaShop
+760,22-03-2024,Lucas Alves,name@company.org,galaxy s23,eletrônicos,3,3500,0.0,Credit Card,Cancelled,mg,TechStore
+761,22-01-2024,Ana Souza,,iPhone 13,eletrônicos,-1,4500,0.0,boleto,Completed,sp,TechStore
+762,2024-03-17 11:30,Maria Silva,,iPhone 13,informatica,1,7000,100.0,boleto,completed,MG,techstore
+763,2024/01/19,Beatriz Costa,,galaxy s23,Informatica,3,5000,,boleto,Cancelled,rj,TechStore
+764,2024-02-15 09:45,JOÃO SILVA,email@example.com,notebook dell,eletrônicos,3,7000,0.0,Credit Card,Cancelled,rj,TechStore
+765,01/02/2024,Carlos Lima,user@domain.com,iphone13,Eletronics,-1,5000,100.0,PIX,cancelled,MG,techstore
+766,2024/02/03,JOÃO SILVA,email@example.com,iPhone 13,informatica,3,7000,,PIX,Cancelled,MG,TechStore
+767,25-02-2024,Lucas Alves,user@domain.com,iphone 13,Informatica,3,5000,0.0,Credit Card,Cancelled,MG,techstore
+768,2024-02-08 15:18,JOÃO SILVA,,galaxy s23,informatica,1,5000,0.0,credit_card,Completed,rj,MegaShop
+769,2024/01/01,Ana Souza,name@company.org,macbook air,informatica,1,3500,200.0,Credit Card,Completed,mg,MegaShop
+770,2024-01-19 23:12,Carlos Lima,name@company.org,Notebook Dell,eletrônicos,-1,3500,200.0,pix,cancelled,rj,TechStore
+771,03/02/2024,Lucas Alves,email@example.com,Galaxy S23,Eletronics,3,4500,,Credit Card,cancelled,MG,techstore
+772,08-02-2024,Maria Silva,,iphone 13,informatica,3,7000,100.0,pix,Cancelled,MG,MegaShop
+773,2024-02-29 11:27,Beatriz Costa,,iPhone 13,Informatica,-1,7000,,credit_card,completed,MG,MegaShop
+774,01-02-2024,JOÃO SILVA,user@domain.com,notebook dell,Eletronicos,3,4500,200.0,pix,cancelled,SP,TechStore
+775,08-01-2024,Lucas Alves,email@example.com,Notebook Dell,Eletronicos,1,5000,0.0,credit_card,Completed,mg,techstore
+776,2024/03/07,Lucas Alves,name@company.org,galaxy s23,Eletronicos,-1,4500,100.0,pix,completed,SP,TechStore
+777,2024-01-01 04:38,Carlos Lima,name@company.org,iPhone 13,informatica,1,3500,100.0,pix,cancelled,SP,TechStore
+778,2024-02-08 12:30,Carlos Lima,,iphone 13,Eletronicos,2,4500,200.0,Credit Card,completed,mg,techstore
+779,2024/01/22,Lucas Alves,email@example.com,iphone13,informatica,2,7000,,pix,Cancelled,mg,MegaShop
+780,20/02/2024,Maria Silva,,galaxy s23,Informatica,1,7000,,credit_card,cancelled,SP,MegaShop
+781,05-01-2024,Lucas Alves,name@company.org,MacBook Air,Eletronics,-1,3500,200.0,credit_card,completed,RJ,techstore
+782,2024/02/14,Lucas Alves,name@company.org,Notebook Dell,Informatica,-1,3500,100.0,Credit Card,Cancelled,mg,MegaShop
+783,2024/02/20,JOÃO SILVA,name@company.org,Notebook Dell,informatica,-1,7000,,PIX,Cancelled,MG,megashop
+784,09-01-2024,Lucas Alves,user@domain.com,MacBook Air,Eletronics,2,4500,0.0,Credit Card,completed,SP,techstore
+785,2024-02-19 13:59,Fernanda Rocha,user@domain.com,iphone13,Informatica,1,3500,200.0,boleto,Completed,sp,MegaShop
+786,2024/01/14,Carlos Lima,name@company.org,MacBook Air,Eletronics,-1,4500,100.0,Credit Card,completed,mg,techstore
+787,25/02/2024,Maria Silva,user@domain.com,iphone 13,Eletronicos,2,3500,0.0,boleto,cancelled,MG,TechStore
+788,2024/02/13,Ana Souza,,macbook air,eletrônicos,-1,4500,100.0,credit_card,cancelled,rj,megashop
+789,10-01-2024,JOÃO SILVA,user@domain.com,iPhone 13,informatica,2,5000,0.0,PIX,Cancelled,SP,techstore
+790,2024-02-07 08:24,Beatriz Costa,email@example.com,Galaxy S23,informatica,3,3500,100.0,PIX,Cancelled,rj,TechStore
+791,2024-03-10 22:57,Ana Souza,user@domain.com,notebook dell,Eletronics,1,7000,200.0,Credit Card,Cancelled,SP,techstore
+792,2024-01-27 17:52,Fernanda Rocha,,iPhone 13,Eletronics,3,3500,100.0,credit_card,cancelled,MG,TechStore
+793,11-03-2024,Beatriz Costa,user@domain.com,Galaxy S23,Eletronics,3,3500,0.0,pix,cancelled,RJ,techstore
+794,2024-01-03 01:01,Carlos Lima,,notebook dell,eletrônicos,2,7000,0.0,pix,cancelled,MG,techstore
+795,15-01-2024,Maria Silva,email@example.com,Galaxy S23,eletrônicos,3,5000,100.0,credit_card,Completed,sp,megashop
+796,2024-03-09 18:02,JOÃO SILVA,user@domain.com,MacBook Air,eletrônicos,1,4500,0.0,boleto,Completed,RJ,MegaShop
+797,18-03-2024,Lucas Alves,,iphone13,Eletronicos,2,5000,100.0,credit_card,Cancelled,MG,techstore
+798,2024/03/04,Fernanda Rocha,email@example.com,macbook air,Eletronics,3,4500,,Credit Card,Cancelled,RJ,TechStore
+799,07/01/2024,JOÃO SILVA,user@domain.com,macbook air,eletrônicos,-1,7000,200.0,boleto,completed,SP,MegaShop
+800,19-01-2024,Fernanda Rocha,user@domain.com,iPhone 13,Eletronics,-1,7000,0.0,boleto,cancelled,RJ,TechStore
+801,08-01-2024,Carlos Lima,,iPhone 13,eletrônicos,-1,7000,0.0,Credit Card,cancelled,sp,megashop
+802,2024/03/09,Fernanda Rocha,user@domain.com,galaxy s23,informatica,3,3500,200.0,Credit Card,Completed,RJ,megashop
+803,24-02-2024,Carlos Lima,email@example.com,macbook air,Eletronics,1,3500,,Credit Card,cancelled,rj,techstore
+804,2024/01/17,Beatriz Costa,email@example.com,notebook dell,Eletronicos,3,3500,100.0,PIX,Cancelled,RJ,MegaShop
+805,2024/03/25,Fernanda Rocha,email@example.com,iphone 13,Informatica,1,3500,200.0,pix,Completed,rj,TechStore
+806,2024-02-29 01:22,Ana Souza,user@domain.com,macbook air,Eletronics,-1,4500,,credit_card,cancelled,sp,MegaShop
+807,05/02/2024,Fernanda Rocha,name@company.org,iPhone 13,eletrônicos,-1,4500,100.0,credit_card,Completed,sp,megashop
+808,2024-03-15 10:02,Lucas Alves,email@example.com,Notebook Dell,informatica,2,3500,200.0,credit_card,completed,RJ,TechStore
+809,2024/01/10,Beatriz Costa,name@company.org,Notebook Dell,Informatica,1,3500,100.0,credit_card,cancelled,RJ,techstore
+810,04-01-2024,Ana Souza,email@example.com,iPhone 13,eletrônicos,3,5000,,boleto,Completed,RJ,techstore
+811,16-03-2024,Fernanda Rocha,name@company.org,iPhone 13,eletrônicos,2,5000,200.0,pix,Completed,SP,techstore
+812,13-03-2024,Ana Souza,,galaxy s23,eletrônicos,-1,3500,0.0,PIX,Cancelled,sp,MegaShop
+813,01-02-2024,Lucas Alves,name@company.org,notebook dell,Eletronics,-1,5000,0.0,credit_card,Cancelled,MG,TechStore
+814,16/02/2024,Beatriz Costa,name@company.org,Galaxy S23,Informatica,2,7000,,PIX,completed,MG,MegaShop
+815,06/02/2024,Beatriz Costa,,MacBook Air,eletrônicos,1,3500,,Credit Card,cancelled,SP,techstore
+816,16-01-2024,Maria Silva,user@domain.com,iphone 13,Eletronicos,-1,3500,100.0,Credit Card,cancelled,rj,MegaShop
+817,2024/01/17,Beatriz Costa,email@example.com,iphone13,Eletronicos,2,5000,0.0,credit_card,Cancelled,rj,megashop
+818,21/03/2024,Lucas Alves,name@company.org,macbook air,Eletronicos,-1,5000,,Credit Card,Completed,MG,MegaShop
+819,2024/03/27,Fernanda Rocha,name@company.org,iphone13,eletrônicos,-1,5000,,boleto,cancelled,RJ,TechStore
+820,2024/03/13,Fernanda Rocha,,iphone 13,eletrônicos,-1,5000,200.0,credit_card,completed,rj,MegaShop
+821,2024-03-14 19:20,Ana Souza,name@company.org,galaxy s23,Informatica,1,5000,200.0,pix,completed,sp,MegaShop
+822,2024-02-03 19:48,JOÃO SILVA,name@company.org,macbook air,informatica,1,4500,200.0,Credit Card,Completed,MG,TechStore
+823,2024/03/10,JOÃO SILVA,user@domain.com,galaxy s23,informatica,2,3500,,pix,cancelled,MG,techstore
+824,28-02-2024,Ana Souza,,iphone13,eletrônicos,1,3500,,boleto,Completed,RJ,TechStore
+825,29-01-2024,Lucas Alves,email@example.com,macbook air,Eletronicos,3,4500,200.0,boleto,Completed,rj,TechStore
+826,31/03/2024,Beatriz Costa,name@company.org,notebook dell,eletrônicos,2,3500,0.0,Credit Card,Cancelled,rj,techstore
+827,2024-03-03 05:46,Beatriz Costa,name@company.org,Galaxy S23,Eletronicos,-1,5000,100.0,pix,Completed,rj,techstore
+828,2024/03/31,Carlos Lima,name@company.org,macbook air,eletrônicos,-1,5000,,boleto,completed,RJ,megashop
+829,03/03/2024,Maria Silva,user@domain.com,galaxy s23,Informatica,3,7000,200.0,pix,Cancelled,sp,megashop
+830,15/01/2024,Fernanda Rocha,,MacBook Air,Informatica,3,3500,200.0,PIX,cancelled,mg,techstore
+831,2024/01/04,Lucas Alves,email@example.com,Notebook Dell,Informatica,2,7000,0.0,pix,cancelled,rj,megashop
+832,2024/02/03,Carlos Lima,user@domain.com,notebook dell,eletrônicos,-1,4500,200.0,PIX,completed,MG,techstore
+833,21-03-2024,Maria Silva,user@domain.com,Notebook Dell,Eletronics,3,4500,0.0,PIX,Completed,mg,TechStore
+834,2024/03/07,Fernanda Rocha,name@company.org,iphone 13,Eletronics,2,4500,,boleto,cancelled,sp,techstore
+835,2024-01-02 01:54,JOÃO SILVA,,galaxy s23,Eletronics,1,3500,,credit_card,completed,mg,techstore
+836,2024/01/05,Fernanda Rocha,name@company.org,iphone13,Eletronicos,1,7000,,credit_card,cancelled,SP,TechStore
+837,2024/03/10,Fernanda Rocha,name@company.org,Notebook Dell,Informatica,2,3500,,PIX,Completed,RJ,MegaShop
+838,28-02-2024,Maria Silva,email@example.com,Galaxy S23,Informatica,3,7000,,PIX,Cancelled,rj,MegaShop
+839,30-03-2024,Ana Souza,,macbook air,Eletronicos,2,7000,0.0,pix,completed,MG,TechStore
+840,2024/02/20,JOÃO SILVA,email@example.com,iphone13,Eletronicos,3,7000,0.0,PIX,completed,sp,megashop
+841,2024-03-16 07:05,Fernanda Rocha,name@company.org,MacBook Air,Eletronics,2,7000,,pix,Cancelled,mg,MegaShop
+842,20-01-2024,Beatriz Costa,name@company.org,MacBook Air,Eletronics,-1,3500,200.0,Credit Card,Cancelled,rj,megashop
+843,06-03-2024,JOÃO SILVA,user@domain.com,iPhone 13,eletrônicos,1,3500,,PIX,Completed,sp,techstore
+844,26/02/2024,Lucas Alves,,macbook air,Informatica,-1,7000,100.0,pix,Completed,RJ,TechStore
+845,25/02/2024,Ana Souza,name@company.org,macbook air,eletrônicos,3,5000,200.0,PIX,Cancelled,MG,MegaShop
+846,2024-03-01 14:13,Ana Souza,,notebook dell,eletrônicos,3,4500,100.0,Credit Card,cancelled,SP,TechStore
+847,2024-02-09 22:12,Maria Silva,email@example.com,MacBook Air,informatica,2,3500,,Credit Card,Completed,RJ,techstore
+848,2024/02/14,Ana Souza,,notebook dell,Eletronics,2,5000,200.0,PIX,completed,SP,techstore
+849,14/01/2024,Fernanda Rocha,user@domain.com,macbook air,informatica,3,4500,200.0,pix,Cancelled,MG,MegaShop
+850,19/03/2024,JOÃO SILVA,user@domain.com,iphone13,informatica,-1,4500,100.0,Credit Card,completed,sp,megashop
+851,01-01-2024,Ana Souza,,galaxy s23,informatica,1,4500,,credit_card,completed,MG,megashop
+852,2024-02-18 12:45,Beatriz Costa,email@example.com,Galaxy S23,eletrônicos,-1,5000,200.0,boleto,completed,rj,megashop
+853,03/03/2024,Maria Silva,email@example.com,Notebook Dell,Informatica,3,3500,,boleto,cancelled,sp,techstore
+854,18/02/2024,Maria Silva,email@example.com,galaxy s23,Eletronics,1,4500,,credit_card,Cancelled,RJ,TechStore
+855,2024/03/18,Ana Souza,user@domain.com,iPhone 13,informatica,3,7000,,credit_card,cancelled,MG,megashop
+856,03/03/2024,Lucas Alves,user@domain.com,iphone 13,eletrônicos,1,3500,200.0,credit_card,cancelled,SP,TechStore
+857,26/02/2024,Lucas Alves,email@example.com,iPhone 13,Eletronics,1,5000,0.0,boleto,completed,MG,MegaShop
+858,07/03/2024,Fernanda Rocha,user@domain.com,macbook air,eletrônicos,-1,7000,0.0,boleto,Completed,sp,megashop
+859,2024/01/06,Ana Souza,user@domain.com,macbook air,Eletronics,2,7000,100.0,credit_card,Cancelled,rj,TechStore
+860,13/03/2024,Ana Souza,user@domain.com,iPhone 13,eletrônicos,1,3500,100.0,credit_card,completed,mg,MegaShop
+861,2024/02/28,Maria Silva,name@company.org,notebook dell,Eletronics,2,5000,100.0,Credit Card,Cancelled,sp,MegaShop
+862,2024/02/22,Ana Souza,name@company.org,MacBook Air,Eletronics,2,5000,100.0,credit_card,cancelled,RJ,MegaShop
+863,14/02/2024,Beatriz Costa,,Galaxy S23,Informatica,-1,4500,0.0,boleto,Cancelled,sp,MegaShop
+864,30/03/2024,Carlos Lima,email@example.com,galaxy s23,Eletronicos,3,3500,100.0,credit_card,completed,rj,techstore
+865,2024-02-29 18:20,Lucas Alves,email@example.com,Notebook Dell,Eletronicos,3,7000,0.0,Credit Card,cancelled,rj,MegaShop
+866,13/02/2024,Carlos Lima,email@example.com,macbook air,eletrônicos,1,4500,200.0,credit_card,cancelled,MG,megashop
+867,2024/03/16,Lucas Alves,name@company.org,Notebook Dell,informatica,-1,7000,,boleto,cancelled,mg,megashop
+868,2024/02/08,Beatriz Costa,,notebook dell,informatica,2,3500,,credit_card,completed,MG,techstore
+869,2024-02-08 19:44,Maria Silva,email@example.com,galaxy s23,eletrônicos,2,4500,100.0,boleto,cancelled,rj,techstore
+870,2024/02/28,Maria Silva,email@example.com,iphone 13,eletrônicos,2,4500,100.0,Credit Card,cancelled,SP,techstore
+871,2024/01/20,Maria Silva,name@company.org,MacBook Air,informatica,3,3500,,pix,completed,rj,megashop
+872,29/02/2024,Carlos Lima,email@example.com,Notebook Dell,Eletronics,1,7000,100.0,pix,cancelled,MG,TechStore
+873,2024/02/14,Ana Souza,name@company.org,Notebook Dell,informatica,1,4500,100.0,credit_card,cancelled,SP,techstore
+874,2024-01-18 15:12,Ana Souza,,notebook dell,eletrônicos,1,4500,200.0,pix,completed,RJ,MegaShop
+875,19/02/2024,JOÃO SILVA,,notebook dell,informatica,-1,3500,200.0,credit_card,cancelled,SP,MegaShop
+876,28/03/2024,Beatriz Costa,email@example.com,macbook air,Informatica,-1,3500,100.0,pix,Completed,rj,megashop
+877,2024/02/24,Fernanda Rocha,,MacBook Air,Eletronics,-1,5000,0.0,PIX,Cancelled,SP,techstore
+878,2024/02/24,Lucas Alves,user@domain.com,galaxy s23,eletrônicos,-1,3500,100.0,PIX,cancelled,rj,TechStore
+879,2024-02-29 09:02,Beatriz Costa,email@example.com,Notebook Dell,Eletronics,1,7000,,pix,Cancelled,mg,MegaShop
+880,2024-01-04 17:17,Carlos Lima,,Notebook Dell,Eletronics,2,5000,200.0,credit_card,Completed,RJ,TechStore
+881,09/03/2024,Lucas Alves,user@domain.com,iphone 13,Informatica,2,4500,0.0,pix,Cancelled,RJ,megashop
+882,2024/03/29,Maria Silva,email@example.com,iphone 13,informatica,-1,3500,0.0,credit_card,cancelled,MG,TechStore
+883,13/02/2024,Lucas Alves,user@domain.com,galaxy s23,Eletronicos,3,7000,,pix,Completed,sp,MegaShop
+884,08/02/2024,Fernanda Rocha,,notebook dell,Eletronics,2,3500,200.0,Credit Card,Cancelled,MG,TechStore
+885,18-03-2024,JOÃO SILVA,user@domain.com,iPhone 13,Informatica,2,5000,200.0,Credit Card,Cancelled,RJ,megashop
+886,2024/03/17,JOÃO SILVA,user@domain.com,iphone13,informatica,1,4500,100.0,boleto,cancelled,MG,megashop
+887,2024/03/22,Ana Souza,email@example.com,Notebook Dell,Informatica,-1,7000,0.0,Credit Card,cancelled,mg,megashop
+888,2024-01-27 17:44,Lucas Alves,,iphone13,Informatica,2,7000,200.0,PIX,Cancelled,SP,techstore
+889,2024-03-08 11:19,JOÃO SILVA,,iphone 13,informatica,3,5000,,boleto,cancelled,rj,TechStore
+890,06-02-2024,Beatriz Costa,name@company.org,iphone13,Eletronicos,-1,4500,,pix,completed,sp,TechStore
+891,14/03/2024,Carlos Lima,email@example.com,galaxy s23,Eletronics,2,7000,,boleto,Completed,mg,MegaShop
+892,05-03-2024,Ana Souza,,MacBook Air,eletrônicos,-1,4500,,Credit Card,cancelled,RJ,TechStore
+893,09-03-2024,Carlos Lima,,notebook dell,eletrônicos,-1,4500,0.0,credit_card,completed,sp,TechStore
+894,17/03/2024,Beatriz Costa,name@company.org,MacBook Air,Eletronicos,-1,3500,200.0,boleto,Completed,mg,megashop
+895,11/03/2024,JOÃO SILVA,email@example.com,MacBook Air,eletrônicos,2,4500,,boleto,completed,RJ,TechStore
+896,04/01/2024,Fernanda Rocha,,iphone 13,Informatica,-1,7000,100.0,PIX,Completed,MG,MegaShop
+897,21-01-2024,Fernanda Rocha,,notebook dell,Eletronicos,1,3500,0.0,pix,Cancelled,mg,TechStore
+898,2024/03/18,Fernanda Rocha,user@domain.com,notebook dell,Eletronicos,1,7000,,boleto,cancelled,mg,megashop
+899,2024/02/24,Carlos Lima,name@company.org,Notebook Dell,eletrônicos,2,5000,0.0,Credit Card,cancelled,sp,MegaShop
+900,2024/01/13,Ana Souza,name@company.org,galaxy s23,Informatica,1,7000,,boleto,cancelled,mg,MegaShop
+901,2024-03-13 08:38,JOÃO SILVA,email@example.com,Notebook Dell,informatica,1,4500,100.0,boleto,Cancelled,RJ,techstore
+902,13/03/2024,JOÃO SILVA,name@company.org,galaxy s23,Informatica,-1,7000,200.0,boleto,completed,SP,techstore
+903,15-03-2024,Beatriz Costa,,iphone 13,Eletronics,1,5000,200.0,Credit Card,Cancelled,MG,MegaShop
+904,18-02-2024,Maria Silva,,iphone13,Eletronics,2,7000,100.0,Credit Card,Cancelled,sp,techstore
+905,20-01-2024,Beatriz Costa,,iPhone 13,informatica,1,4500,200.0,Credit Card,completed,RJ,TechStore
+906,2024-02-21 20:06,Carlos Lima,user@domain.com,macbook air,eletrônicos,3,3500,200.0,Credit Card,Cancelled,mg,techstore
+907,2024-03-29 20:54,Beatriz Costa,name@company.org,galaxy s23,informatica,2,4500,,boleto,Completed,mg,techstore
+908,09/01/2024,Beatriz Costa,name@company.org,MacBook Air,Informatica,3,3500,100.0,credit_card,Completed,RJ,TechStore
+909,2024-01-26 15:07,Beatriz Costa,name@company.org,Galaxy S23,informatica,-1,3500,,pix,Cancelled,MG,TechStore
+910,2024-03-15 13:55,Ana Souza,,notebook dell,informatica,1,7000,100.0,boleto,cancelled,mg,techstore
+911,2024/02/12,Ana Souza,name@company.org,macbook air,informatica,3,5000,200.0,boleto,cancelled,SP,techstore
+912,2024-03-03 00:20,Fernanda Rocha,name@company.org,notebook dell,Eletronics,-1,7000,100.0,credit_card,cancelled,RJ,techstore
+913,2024/01/25,Fernanda Rocha,email@example.com,macbook air,Informatica,2,4500,200.0,credit_card,Cancelled,MG,techstore
+914,14/03/2024,Fernanda Rocha,,iphone 13,informatica,3,4500,100.0,Credit Card,Cancelled,MG,megashop
+915,24-03-2024,Fernanda Rocha,email@example.com,galaxy s23,Eletronics,-1,5000,100.0,Credit Card,Cancelled,RJ,MegaShop
+916,10-02-2024,Maria Silva,user@domain.com,notebook dell,Eletronics,-1,7000,,Credit Card,cancelled,RJ,TechStore
+917,2024/03/31,Carlos Lima,user@domain.com,notebook dell,Eletronics,3,5000,200.0,PIX,completed,sp,megashop
+918,05-02-2024,Maria Silva,,notebook dell,Informatica,2,4500,200.0,Credit Card,Cancelled,MG,megashop
+919,2024/01/08,Maria Silva,,MacBook Air,eletrônicos,3,5000,200.0,credit_card,Cancelled,mg,megashop
+920,20/01/2024,Ana Souza,,macbook air,Eletronics,3,4500,0.0,PIX,Cancelled,mg,TechStore
+921,18/01/2024,Ana Souza,name@company.org,MacBook Air,eletrônicos,3,5000,,pix,Cancelled,RJ,techstore
+922,27-03-2024,Carlos Lima,user@domain.com,notebook dell,Informatica,3,3500,100.0,credit_card,Completed,MG,MegaShop
+923,2024/01/03,Lucas Alves,email@example.com,iphone13,Eletronicos,1,5000,,PIX,Completed,MG,TechStore
+924,09-03-2024,Fernanda Rocha,user@domain.com,galaxy s23,Informatica,1,7000,100.0,pix,completed,mg,MegaShop
+925,10-01-2024,Beatriz Costa,user@domain.com,galaxy s23,Eletronicos,3,7000,,PIX,cancelled,SP,TechStore
+926,29-01-2024,Lucas Alves,email@example.com,Galaxy S23,informatica,2,5000,100.0,boleto,completed,sp,techstore
+927,2024/01/27,Maria Silva,name@company.org,Notebook Dell,Eletronics,1,3500,0.0,Credit Card,completed,sp,MegaShop
+928,21/01/2024,Carlos Lima,user@domain.com,iphone13,Informatica,2,4500,200.0,credit_card,cancelled,mg,techstore
+929,18-02-2024,Beatriz Costa,name@company.org,iphone13,Eletronicos,-1,7000,100.0,Credit Card,Completed,sp,techstore
+930,16/01/2024,Maria Silva,name@company.org,macbook air,Eletronics,3,5000,,pix,Cancelled,MG,TechStore
+931,2024/02/28,Ana Souza,user@domain.com,galaxy s23,Eletronicos,-1,7000,,pix,Cancelled,sp,TechStore
+932,2024/03/24,Maria Silva,email@example.com,iphone 13,eletrônicos,-1,7000,0.0,Credit Card,Completed,sp,techstore
+933,2024/01/18,Beatriz Costa,email@example.com,notebook dell,eletrônicos,1,3500,100.0,pix,completed,sp,techstore
+934,26/03/2024,Ana Souza,,notebook dell,Eletronics,1,4500,0.0,boleto,Cancelled,SP,TechStore
+935,2024-02-12 00:56,Beatriz Costa,,notebook dell,informatica,-1,3500,100.0,PIX,completed,sp,TechStore
+936,2024-01-02 11:57,Carlos Lima,user@domain.com,MacBook Air,Informatica,2,3500,,PIX,cancelled,sp,TechStore
+937,2024-02-09 15:30,Carlos Lima,email@example.com,MacBook Air,informatica,3,4500,200.0,Credit Card,completed,sp,techstore
+938,2024-01-19 07:42,JOÃO SILVA,email@example.com,Galaxy S23,Eletronics,1,3500,,Credit Card,Cancelled,RJ,megashop
+939,2024/03/26,Lucas Alves,,iphone 13,informatica,3,4500,200.0,credit_card,cancelled,mg,TechStore
+940,26-01-2024,Ana Souza,name@company.org,iPhone 13,informatica,2,3500,100.0,pix,cancelled,RJ,techstore
+941,21-03-2024,Maria Silva,email@example.com,galaxy s23,informatica,-1,4500,,boleto,Cancelled,sp,MegaShop
+942,2024-02-13 15:49,Fernanda Rocha,email@example.com,Notebook Dell,Informatica,-1,3500,200.0,credit_card,completed,SP,techstore
+943,28-02-2024,Carlos Lima,email@example.com,macbook air,Eletronicos,3,4500,200.0,PIX,completed,rj,techstore
+944,2024-01-19 21:14,Fernanda Rocha,name@company.org,macbook air,Eletronics,1,4500,200.0,PIX,completed,mg,techstore
+945,17/02/2024,Ana Souza,,iPhone 13,Informatica,2,4500,100.0,boleto,cancelled,MG,megashop
+946,2024/03/01,Lucas Alves,user@domain.com,macbook air,Eletronics,2,5000,0.0,Credit Card,Completed,SP,megashop
+947,18-01-2024,Carlos Lima,name@company.org,Galaxy S23,eletrônicos,2,4500,,boleto,Completed,sp,MegaShop
+948,2024/01/18,Fernanda Rocha,name@company.org,Notebook Dell,Eletronicos,2,4500,,credit_card,Cancelled,MG,TechStore
+949,21-03-2024,JOÃO SILVA,user@domain.com,iphone13,Eletronics,2,7000,200.0,boleto,Completed,rj,MegaShop
+950,15/01/2024,Beatriz Costa,email@example.com,iphone13,Eletronicos,-1,4500,,PIX,Cancelled,sp,megashop
+951,2024/03/30,Lucas Alves,email@example.com,macbook air,Eletronics,1,3500,200.0,pix,Cancelled,RJ,TechStore
+952,02-01-2024,Lucas Alves,name@company.org,galaxy s23,Eletronicos,-1,4500,,pix,cancelled,MG,megashop
+953,2024/01/06,Beatriz Costa,name@company.org,notebook dell,Informatica,1,3500,0.0,credit_card,Cancelled,mg,megashop
+954,28/02/2024,Beatriz Costa,user@domain.com,iphone 13,Eletronicos,1,7000,,boleto,Completed,RJ,megashop
+955,04/01/2024,Ana Souza,email@example.com,MacBook Air,Eletronicos,3,5000,200.0,boleto,cancelled,mg,MegaShop
+956,21-01-2024,Fernanda Rocha,name@company.org,iphone13,Eletronics,3,7000,200.0,boleto,completed,RJ,MegaShop
+957,13-01-2024,JOÃO SILVA,name@company.org,galaxy s23,Informatica,-1,5000,,boleto,Cancelled,rj,MegaShop
+958,2024/01/21,Fernanda Rocha,email@example.com,macbook air,informatica,1,3500,100.0,Credit Card,cancelled,MG,TechStore
+959,2024/01/26,Carlos Lima,email@example.com,iphone 13,Informatica,-1,5000,100.0,credit_card,Cancelled,MG,TechStore
+960,2024-02-11 07:28,Carlos Lima,email@example.com,Galaxy S23,eletrônicos,1,4500,100.0,Credit Card,completed,rj,techstore
+961,19-01-2024,Beatriz Costa,,macbook air,informatica,2,3500,,Credit Card,cancelled,sp,megashop
+962,21-03-2024,Ana Souza,email@example.com,Notebook Dell,eletrônicos,-1,5000,200.0,boleto,Cancelled,SP,techstore
+963,2024-02-11 22:15,Fernanda Rocha,email@example.com,Galaxy S23,Eletronics,2,3500,,PIX,completed,rj,MegaShop
+964,14/03/2024,Maria Silva,user@domain.com,macbook air,Informatica,-1,7000,,PIX,Completed,RJ,megashop
+965,2024-03-31 04:04,Lucas Alves,email@example.com,MacBook Air,Informatica,3,3500,200.0,Credit Card,cancelled,sp,megashop
+966,09/02/2024,Fernanda Rocha,,macbook air,informatica,3,5000,100.0,boleto,Completed,MG,TechStore
+967,15/02/2024,JOÃO SILVA,name@company.org,iphone 13,eletrônicos,1,3500,,credit_card,cancelled,mg,TechStore
+968,12-02-2024,JOÃO SILVA,,Notebook Dell,eletrônicos,-1,7000,,credit_card,Cancelled,RJ,techstore
+969,2024/03/31,Carlos Lima,name@company.org,Galaxy S23,eletrônicos,3,7000,0.0,boleto,Completed,RJ,megashop
+970,2024-01-13 16:16,JOÃO SILVA,email@example.com,iPhone 13,informatica,1,3500,0.0,credit_card,Completed,RJ,megashop
+971,09-02-2024,JOÃO SILVA,name@company.org,macbook air,eletrônicos,3,3500,100.0,boleto,Completed,mg,techstore
+972,17-03-2024,Maria Silva,name@company.org,iPhone 13,informatica,2,7000,100.0,credit_card,Cancelled,RJ,TechStore
+973,14/02/2024,Beatriz Costa,name@company.org,Notebook Dell,Informatica,2,3500,,PIX,cancelled,rj,TechStore
+974,26/03/2024,Fernanda Rocha,name@company.org,MacBook Air,eletrônicos,3,4500,200.0,pix,Completed,RJ,TechStore
+975,02/03/2024,Ana Souza,,Notebook Dell,eletrônicos,1,3500,200.0,pix,completed,RJ,megashop
+976,2024-02-21 13:24,Ana Souza,,macbook air,Informatica,1,7000,0.0,PIX,cancelled,RJ,megashop
+977,2024/02/06,Beatriz Costa,user@domain.com,macbook air,eletrônicos,1,3500,100.0,boleto,Completed,MG,TechStore
+978,07/01/2024,Beatriz Costa,,Notebook Dell,Eletronicos,2,5000,0.0,Credit Card,Completed,rj,techstore
+979,2024-01-29 22:20,Maria Silva,name@company.org,notebook dell,eletrônicos,1,4500,,credit_card,Cancelled,SP,techstore
+980,2024-03-25 10:11,JOÃO SILVA,,iphone 13,informatica,-1,4500,200.0,Credit Card,Cancelled,rj,MegaShop
+981,27-01-2024,Carlos Lima,,galaxy s23,eletrônicos,3,7000,0.0,pix,Cancelled,MG,TechStore
+982,2024-03-21 22:25,Lucas Alves,name@company.org,iphone13,Eletronicos,1,7000,100.0,Credit Card,cancelled,SP,techstore
+983,2024/03/09,Fernanda Rocha,email@example.com,galaxy s23,Eletronicos,3,7000,200.0,credit_card,cancelled,sp,TechStore
+984,2024-03-12 15:12,Maria Silva,,Galaxy S23,Eletronicos,2,3500,,pix,completed,SP,TechStore
+985,2024-01-31 13:39,Lucas Alves,,macbook air,eletrônicos,3,7000,100.0,Credit Card,Cancelled,SP,TechStore
+986,20/01/2024,Lucas Alves,,iPhone 13,Informatica,3,4500,200.0,pix,completed,RJ,TechStore
+987,29-01-2024,Maria Silva,user@domain.com,Galaxy S23,informatica,2,5000,,PIX,Cancelled,MG,techstore
+988,2024-01-19 17:20,Beatriz Costa,,iphone 13,Eletronics,1,3500,0.0,boleto,Completed,sp,TechStore
+989,2024-03-28 07:00,Fernanda Rocha,,Galaxy S23,Eletronicos,-1,3500,0.0,PIX,Completed,SP,megashop
+990,14-03-2024,Beatriz Costa,name@company.org,galaxy s23,Eletronics,3,7000,,pix,cancelled,sp,megashop
+991,2024/03/09,JOÃO SILVA,,Notebook Dell,Eletronicos,2,5000,100.0,pix,Cancelled,sp,TechStore
+992,28/02/2024,Carlos Lima,email@example.com,notebook dell,Informatica,2,7000,100.0,pix,cancelled,rj,megashop
+993,29/02/2024,JOÃO SILVA,name@company.org,Galaxy S23,informatica,3,7000,100.0,Credit Card,Cancelled,rj,megashop
+994,2024-02-17 20:19,Beatriz Costa,,MacBook Air,Eletronics,2,7000,100.0,PIX,cancelled,SP,techstore
+995,28-01-2024,Maria Silva,name@company.org,Galaxy S23,Informatica,2,7000,,PIX,completed,RJ,techstore
+996,23-03-2024,JOÃO SILVA,email@example.com,iphone 13,Informatica,2,4500,,boleto,Completed,mg,TechStore
+997,2024/01/09,Ana Souza,user@domain.com,Galaxy S23,eletrônicos,1,3500,200.0,Credit Card,Cancelled,SP,MegaShop
+998,2024/03/20,Ana Souza,name@company.org,iphone13,informatica,-1,7000,200.0,Credit Card,completed,sp,megashop
+999,16/01/2024,Maria Silva,email@example.com,iphone 13,Informatica,-1,4500,,credit_card,Completed,sp,megashop
+1000,01/03/2024,Carlos Lima,,iPhone 13,Informatica,2,3500,200.0,PIX,Cancelled,RJ,TechStore
